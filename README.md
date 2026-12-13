@@ -5,12 +5,7 @@ Suíte de testes de performance em JavaScript com **Grafana k6**. O alvo é a AP
 - O código da API está em `api/` **sem nenhuma alteração**. Lentidões e falhas originais foram mantidas.
 - A suíte fica em `test/k6/`.
 - As evidências das execuções reais estão em [`EVIDENCIAS.md`](EVIDENCIAS.md) e em `test/k6/results/`.
-
-> **Sobre o ambiente das evidências**
->
-> As execuções registradas foram feitas num ambiente Linux sem acesso ao registro do npm. Por isso, as 4 dependências da API (`express`, `jsonwebtoken`, `bcryptjs` e `swagger-ui-express`) foram trocadas por **substitutos mínimos** que ficam fora do código da API (veja [`docs/ambiente-sem-npm/`](docs/ambiente-sem-npm/README.md)). Toda a lógica de lentidão e de falhas (`api/src/utils/performance.js`) é a original.
->
-> Para reproduzir com as bibliotecas reais, siga a seção [Instalação](#2-instalação) (`npm install`). Os comportamentos analisados dependem apenas do código original da API: as faixas de req/s que disparam latência ou erro. Por isso, devem se repetir.
+- O dashboard HTML da carga alta e o relatório do problema encontrado estão em [`entrega/`](entrega/).
 
 ---
 
@@ -22,7 +17,7 @@ Suíte de testes de performance em JavaScript com **Grafana k6**. O alvo é a AP
 ├── docker/api.Dockerfile         # imagem da API para o Docker Compose
 ├── docker-compose.yml            # API + k6 em containers
 ├── EVIDENCIAS.md                 # documento de evidências (resultados reais)
-├── docs/ambiente-sem-npm/        # substitutos de dependências usados SÓ no ambiente das evidências
+├── entrega/                      # dashboard HTML da carga alta + relatório do problema (PDF/MD) + prints
 └── test/k6/
     ├── config/
     │   ├── env.js                # variáveis de ambiente (URL, credenciais, intensidade)
@@ -72,7 +67,7 @@ npm start            # http://localhost:3000  |  Swagger: http://localhost:3000/
 
 ### 2.2 k6 (local)
 
-Versão usada nas evidências: **k6 v1.4.2**.
+Versões usadas nas evidências: **k6 v2.4.0** e **Node.js v22.21.0**.
 
 | SO | Comando |
 |---|---|
@@ -134,7 +129,7 @@ docker compose down
 
 O container do k6 (`grafana/k6:1.4.2`) monta `./test/k6` e grava os resultados em `test/k6/results/` no host. A cada novo teste de carga, use `docker compose restart api` para zerar o estado.
 
-> O `docker-compose.yml` **não foi executado** no ambiente das evidências (não havia daemon Docker). O script `run-docker.sh` usado como entrypoint foi executado localmente com `sh`, sem Docker (execução `smoke-posix-runner`).
+> As evidências deste trabalho foram geradas pela CLI local (`run.sh`). O `docker-compose.yml` está disponível como alternativa, mas não foi usado nas execuções registradas.
 
 ### 3.3 Quando os thresholds falham (esperado)
 
@@ -403,7 +398,6 @@ Cada classe é registrada no log (`k6-output.log`) com endpoint, status e trecho
 | `raw-metrics.json.gz` | métricas brutas ponto a ponto (`--out json`) |
 | `k6-output.log` | saída do console, incluindo os logs de erro classificados |
 | `exit-code.txt` | código de saída do k6 |
-| `api-server.log` | log da API durante a execução (só nas execuções de evidência) |
 | `timeline.md` | req/s × latência × erros por janela de 15 s (`scripts/timeline.py`) |
 
 Para gerar a linha do tempo de uma execução nova:

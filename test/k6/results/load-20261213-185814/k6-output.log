@@ -1,0 +1,415 @@
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+
+     execution: local
+        script: test/k6/tests/load.test.js
+ web dashboard: http://127.0.0.1:5665
+        output: json (test/k6/results/load-20261213-185814/raw-metrics.json.gz)
+
+     scenarios: (100.00%) 2 scenarios, 6 max VUs, 1m50s max duration (incl. graceful stop):
+              * cadastro_fechado: Up to 1 looping VUs for 1m20s over 3 stages (gracefulRampDown: 30s, exec: onboardingJourney, gracefulStop: 30s)
+              * compra_fechado: Up to 5 looping VUs for 1m20s over 3 stages (gracefulRampDown: 30s, exec: purchaseJourney, gracefulStop: 30s)
+
+time="2026-12-13T18:58:14-03:00" level=info msg="[setup] RUN_ID=load-20261213-185814 | pool=240 produtos | dataset=15 linhas" source=console
+
+running (0m01.0s), 0/6 VUs, 0 complete and 0 interrupted iterations
+cadastro_fechado   [   1% ] 0/1 VUs  0m00.8s/1m20.0s
+compra_fechado     [   1% ] 0/5 VUs  0m00.8s/1m20.0s
+
+running (0m02.0s), 0/6 VUs, 0 complete and 0 interrupted iterations
+cadastro_fechado   [   2% ] 0/1 VUs  0m01.8s/1m20.0s
+compra_fechado     [   2% ] 0/5 VUs  0m01.8s/1m20.0s
+
+running (0m03.0s), 0/6 VUs, 0 complete and 0 interrupted iterations
+cadastro_fechado   [   3% ] 0/1 VUs  0m02.8s/1m20.0s
+compra_fechado     [   3% ] 0/5 VUs  0m02.8s/1m20.0s
+
+running (0m04.0s), 0/6 VUs, 0 complete and 0 interrupted iterations
+cadastro_fechado   [   5% ] 0/1 VUs  0m03.8s/1m20.0s
+compra_fechado     [   5% ] 0/5 VUs  0m03.8s/1m20.0s
+
+running (0m05.0s), 1/6 VUs, 0 complete and 0 interrupted iterations
+cadastro_fechado   [   6% ] 0/1 VUs  0m04.8s/1m20.0s
+compra_fechado     [   6% ] 1/5 VUs  0m04.8s/1m20.0s
+
+running (0m06.0s), 1/6 VUs, 0 complete and 0 interrupted iterations
+cadastro_fechado   [   7% ] 0/1 VUs  0m05.8s/1m20.0s
+compra_fechado     [   7% ] 1/5 VUs  0m05.8s/1m20.0s
+
+running (0m07.0s), 1/6 VUs, 0 complete and 0 interrupted iterations
+cadastro_fechado   [   8% ] 0/1 VUs  0m06.8s/1m20.0s
+compra_fechado     [   8% ] 1/5 VUs  0m06.8s/1m20.0s
+
+running (0m08.0s), 1/6 VUs, 0 complete and 0 interrupted iterations
+cadastro_fechado   [  10% ] 0/1 VUs  0m07.8s/1m20.0s
+compra_fechado     [  10% ] 1/5 VUs  0m07.8s/1m20.0s
+
+running (0m09.0s), 2/6 VUs, 0 complete and 0 interrupted iterations
+cadastro_fechado   [  11% ] 0/1 VUs  0m08.8s/1m20.0s
+compra_fechado     [  11% ] 2/5 VUs  0m08.8s/1m20.0s
+
+running (0m10.0s), 2/6 VUs, 0 complete and 0 interrupted iterations
+cadastro_fechado   [  12% ] 0/1 VUs  0m09.8s/1m20.0s
+compra_fechado     [  12% ] 2/5 VUs  0m09.8s/1m20.0s
+
+running (0m11.0s), 2/6 VUs, 0 complete and 0 interrupted iterations
+cadastro_fechado   [  13% ] 0/1 VUs  0m10.8s/1m20.0s
+compra_fechado     [  13% ] 2/5 VUs  0m10.8s/1m20.0s
+
+running (0m12.0s), 2/6 VUs, 0 complete and 0 interrupted iterations
+cadastro_fechado   [  15% ] 0/1 VUs  0m11.8s/1m20.0s
+compra_fechado     [  15% ] 2/5 VUs  0m11.8s/1m20.0s
+
+running (0m13.0s), 3/6 VUs, 0 complete and 0 interrupted iterations
+cadastro_fechado   [  16% ] 0/1 VUs  0m12.8s/1m20.0s
+compra_fechado     [  16% ] 3/5 VUs  0m12.8s/1m20.0s
+
+running (0m14.0s), 3/6 VUs, 0 complete and 0 interrupted iterations
+cadastro_fechado   [  17% ] 0/1 VUs  0m13.8s/1m20.0s
+compra_fechado     [  17% ] 3/5 VUs  0m13.8s/1m20.0s
+
+running (0m15.0s), 3/6 VUs, 0 complete and 0 interrupted iterations
+cadastro_fechado   [  18% ] 0/1 VUs  0m14.8s/1m20.0s
+compra_fechado     [  18% ] 3/5 VUs  0m14.8s/1m20.0s
+
+running (0m16.0s), 3/6 VUs, 0 complete and 0 interrupted iterations
+cadastro_fechado   [  20% ] 0/1 VUs  0m15.8s/1m20.0s
+compra_fechado     [  20% ] 3/5 VUs  0m15.8s/1m20.0s
+
+running (0m17.0s), 4/6 VUs, 1 complete and 0 interrupted iterations
+cadastro_fechado   [  21% ] 0/1 VUs  0m16.8s/1m20.0s
+compra_fechado     [  21% ] 4/5 VUs  0m16.8s/1m20.0s
+
+running (0m18.0s), 4/6 VUs, 1 complete and 0 interrupted iterations
+cadastro_fechado   [  22% ] 0/1 VUs  0m17.8s/1m20.0s
+compra_fechado     [  22% ] 4/5 VUs  0m17.8s/1m20.0s
+
+running (0m19.0s), 4/6 VUs, 1 complete and 0 interrupted iterations
+cadastro_fechado   [  23% ] 0/1 VUs  0m18.8s/1m20.0s
+compra_fechado     [  23% ] 4/5 VUs  0m18.8s/1m20.0s
+
+running (0m20.0s), 4/6 VUs, 2 complete and 0 interrupted iterations
+cadastro_fechado   [  25% ] 0/1 VUs  0m19.8s/1m20.0s
+compra_fechado     [  25% ] 4/5 VUs  0m19.8s/1m20.0s
+
+running (0m21.0s), 6/6 VUs, 2 complete and 0 interrupted iterations
+cadastro_fechado   [  26% ] 1/1 VUs  0m20.8s/1m20.0s
+compra_fechado     [  26% ] 5/5 VUs  0m20.8s/1m20.0s
+
+running (0m22.0s), 6/6 VUs, 2 complete and 0 interrupted iterations
+cadastro_fechado   [  27% ] 1/1 VUs  0m21.8s/1m20.0s
+compra_fechado     [  27% ] 5/5 VUs  0m21.8s/1m20.0s
+
+running (0m23.0s), 6/6 VUs, 3 complete and 0 interrupted iterations
+cadastro_fechado   [  28% ] 1/1 VUs  0m22.8s/1m20.0s
+compra_fechado     [  28% ] 5/5 VUs  0m22.8s/1m20.0s
+
+running (0m24.0s), 6/6 VUs, 3 complete and 0 interrupted iterations
+cadastro_fechado   [  30% ] 1/1 VUs  0m23.8s/1m20.0s
+compra_fechado     [  30% ] 5/5 VUs  0m23.8s/1m20.0s
+
+running (0m25.0s), 6/6 VUs, 4 complete and 0 interrupted iterations
+cadastro_fechado   [  31% ] 1/1 VUs  0m24.8s/1m20.0s
+compra_fechado     [  31% ] 5/5 VUs  0m24.8s/1m20.0s
+
+running (0m26.0s), 6/6 VUs, 4 complete and 0 interrupted iterations
+cadastro_fechado   [  32% ] 1/1 VUs  0m25.8s/1m20.0s
+compra_fechado     [  32% ] 5/5 VUs  0m25.8s/1m20.0s
+
+running (0m27.0s), 6/6 VUs, 5 complete and 0 interrupted iterations
+cadastro_fechado   [  33% ] 1/1 VUs  0m26.8s/1m20.0s
+compra_fechado     [  33% ] 5/5 VUs  0m26.8s/1m20.0s
+
+running (0m28.0s), 6/6 VUs, 6 complete and 0 interrupted iterations
+cadastro_fechado   [  35% ] 1/1 VUs  0m27.8s/1m20.0s
+compra_fechado     [  35% ] 5/5 VUs  0m27.8s/1m20.0s
+
+running (0m29.0s), 6/6 VUs, 7 complete and 0 interrupted iterations
+cadastro_fechado   [  36% ] 1/1 VUs  0m28.8s/1m20.0s
+compra_fechado     [  36% ] 5/5 VUs  0m28.8s/1m20.0s
+
+running (0m30.0s), 6/6 VUs, 8 complete and 0 interrupted iterations
+cadastro_fechado   [  37% ] 1/1 VUs  0m29.8s/1m20.0s
+compra_fechado     [  37% ] 5/5 VUs  0m29.8s/1m20.0s
+
+running (0m31.0s), 6/6 VUs, 8 complete and 0 interrupted iterations
+cadastro_fechado   [  38% ] 1/1 VUs  0m30.8s/1m20.0s
+compra_fechado     [  38% ] 5/5 VUs  0m30.8s/1m20.0s
+
+running (0m32.0s), 6/6 VUs, 9 complete and 0 interrupted iterations
+cadastro_fechado   [  40% ] 1/1 VUs  0m31.8s/1m20.0s
+compra_fechado     [  40% ] 5/5 VUs  0m31.8s/1m20.0s
+
+running (0m33.0s), 6/6 VUs, 10 complete and 0 interrupted iterations
+cadastro_fechado   [  41% ] 1/1 VUs  0m32.8s/1m20.0s
+compra_fechado     [  41% ] 5/5 VUs  0m32.8s/1m20.0s
+
+running (0m34.0s), 6/6 VUs, 10 complete and 0 interrupted iterations
+cadastro_fechado   [  42% ] 1/1 VUs  0m33.8s/1m20.0s
+compra_fechado     [  42% ] 5/5 VUs  0m33.8s/1m20.0s
+
+running (0m35.0s), 6/6 VUs, 10 complete and 0 interrupted iterations
+cadastro_fechado   [  43% ] 1/1 VUs  0m34.8s/1m20.0s
+compra_fechado     [  43% ] 5/5 VUs  0m34.8s/1m20.0s
+
+running (0m36.0s), 6/6 VUs, 12 complete and 0 interrupted iterations
+cadastro_fechado   [  45% ] 1/1 VUs  0m35.8s/1m20.0s
+compra_fechado     [  45% ] 5/5 VUs  0m35.8s/1m20.0s
+
+running (0m37.0s), 6/6 VUs, 12 complete and 0 interrupted iterations
+cadastro_fechado   [  46% ] 1/1 VUs  0m36.8s/1m20.0s
+compra_fechado     [  46% ] 5/5 VUs  0m36.8s/1m20.0s
+
+running (0m38.0s), 6/6 VUs, 12 complete and 0 interrupted iterations
+cadastro_fechado   [  47% ] 1/1 VUs  0m37.8s/1m20.0s
+compra_fechado     [  47% ] 5/5 VUs  0m37.8s/1m20.0s
+
+running (0m39.0s), 6/6 VUs, 12 complete and 0 interrupted iterations
+cadastro_fechado   [  48% ] 1/1 VUs  0m38.8s/1m20.0s
+compra_fechado     [  48% ] 5/5 VUs  0m38.8s/1m20.0s
+
+running (0m40.0s), 6/6 VUs, 12 complete and 0 interrupted iterations
+cadastro_fechado   [  50% ] 1/1 VUs  0m39.8s/1m20.0s
+compra_fechado     [  50% ] 5/5 VUs  0m39.8s/1m20.0s
+
+running (0m41.0s), 6/6 VUs, 14 complete and 0 interrupted iterations
+cadastro_fechado   [  51% ] 1/1 VUs  0m40.8s/1m20.0s
+compra_fechado     [  51% ] 5/5 VUs  0m40.8s/1m20.0s
+
+running (0m42.0s), 6/6 VUs, 15 complete and 0 interrupted iterations
+cadastro_fechado   [  52% ] 1/1 VUs  0m41.8s/1m20.0s
+compra_fechado     [  52% ] 5/5 VUs  0m41.8s/1m20.0s
+
+running (0m43.0s), 6/6 VUs, 15 complete and 0 interrupted iterations
+cadastro_fechado   [  53% ] 1/1 VUs  0m42.8s/1m20.0s
+compra_fechado     [  53% ] 5/5 VUs  0m42.8s/1m20.0s
+
+running (0m44.0s), 6/6 VUs, 17 complete and 0 interrupted iterations
+cadastro_fechado   [  55% ] 1/1 VUs  0m43.8s/1m20.0s
+compra_fechado     [  55% ] 5/5 VUs  0m43.8s/1m20.0s
+
+running (0m45.0s), 6/6 VUs, 18 complete and 0 interrupted iterations
+cadastro_fechado   [  56% ] 1/1 VUs  0m44.8s/1m20.0s
+compra_fechado     [  56% ] 5/5 VUs  0m44.8s/1m20.0s
+
+running (0m46.0s), 6/6 VUs, 19 complete and 0 interrupted iterations
+cadastro_fechado   [  57% ] 1/1 VUs  0m45.8s/1m20.0s
+compra_fechado     [  57% ] 5/5 VUs  0m45.8s/1m20.0s
+
+running (0m47.0s), 6/6 VUs, 19 complete and 0 interrupted iterations
+cadastro_fechado   [  58% ] 1/1 VUs  0m46.8s/1m20.0s
+compra_fechado     [  58% ] 5/5 VUs  0m46.8s/1m20.0s
+
+running (0m48.0s), 6/6 VUs, 20 complete and 0 interrupted iterations
+cadastro_fechado   [  60% ] 1/1 VUs  0m47.8s/1m20.0s
+compra_fechado     [  60% ] 5/5 VUs  0m47.8s/1m20.0s
+
+running (0m49.0s), 6/6 VUs, 20 complete and 0 interrupted iterations
+cadastro_fechado   [  61% ] 1/1 VUs  0m48.8s/1m20.0s
+compra_fechado     [  61% ] 5/5 VUs  0m48.8s/1m20.0s
+
+running (0m50.0s), 6/6 VUs, 20 complete and 0 interrupted iterations
+cadastro_fechado   [  62% ] 1/1 VUs  0m49.8s/1m20.0s
+compra_fechado     [  62% ] 5/5 VUs  0m49.8s/1m20.0s
+
+running (0m51.0s), 6/6 VUs, 20 complete and 0 interrupted iterations
+cadastro_fechado   [  63% ] 1/1 VUs  0m50.8s/1m20.0s
+compra_fechado     [  63% ] 5/5 VUs  0m50.8s/1m20.0s
+
+running (0m52.0s), 6/6 VUs, 22 complete and 0 interrupted iterations
+cadastro_fechado   [  65% ] 1/1 VUs  0m51.8s/1m20.0s
+compra_fechado     [  65% ] 5/5 VUs  0m51.8s/1m20.0s
+
+running (0m53.0s), 6/6 VUs, 22 complete and 0 interrupted iterations
+cadastro_fechado   [  66% ] 1/1 VUs  0m52.8s/1m20.0s
+compra_fechado     [  66% ] 5/5 VUs  0m52.8s/1m20.0s
+
+running (0m54.0s), 6/6 VUs, 22 complete and 0 interrupted iterations
+cadastro_fechado   [  67% ] 1/1 VUs  0m53.8s/1m20.0s
+compra_fechado     [  67% ] 5/5 VUs  0m53.8s/1m20.0s
+
+running (0m55.0s), 6/6 VUs, 23 complete and 0 interrupted iterations
+cadastro_fechado   [  68% ] 1/1 VUs  0m54.8s/1m20.0s
+compra_fechado     [  68% ] 5/5 VUs  0m54.8s/1m20.0s
+
+running (0m56.0s), 6/6 VUs, 24 complete and 0 interrupted iterations
+cadastro_fechado   [  70% ] 1/1 VUs  0m55.8s/1m20.0s
+compra_fechado     [  70% ] 5/5 VUs  0m55.8s/1m20.0s
+
+running (0m57.0s), 6/6 VUs, 25 complete and 0 interrupted iterations
+cadastro_fechado   [  71% ] 1/1 VUs  0m56.8s/1m20.0s
+compra_fechado     [  71% ] 5/5 VUs  0m56.8s/1m20.0s
+
+running (0m58.0s), 6/6 VUs, 26 complete and 0 interrupted iterations
+cadastro_fechado   [  72% ] 1/1 VUs  0m57.8s/1m20.0s
+compra_fechado     [  72% ] 5/5 VUs  0m57.8s/1m20.0s
+
+running (0m59.0s), 6/6 VUs, 28 complete and 0 interrupted iterations
+cadastro_fechado   [  73% ] 1/1 VUs  0m58.8s/1m20.0s
+compra_fechado     [  73% ] 5/5 VUs  0m58.8s/1m20.0s
+
+running (1m00.0s), 6/6 VUs, 28 complete and 0 interrupted iterations
+cadastro_fechado   [  75% ] 1/1 VUs  0m59.8s/1m20.0s
+compra_fechado     [  75% ] 5/5 VUs  0m59.8s/1m20.0s
+
+running (1m01.0s), 6/6 VUs, 28 complete and 0 interrupted iterations
+cadastro_fechado   [  76% ] 1/1 VUs  1m00.8s/1m20.0s
+compra_fechado     [  76% ] 5/5 VUs  1m00.8s/1m20.0s
+
+running (1m02.0s), 6/6 VUs, 29 complete and 0 interrupted iterations
+cadastro_fechado   [  77% ] 1/1 VUs  1m01.8s/1m20.0s
+compra_fechado     [  77% ] 5/5 VUs  1m01.8s/1m20.0s
+
+running (1m03.0s), 6/6 VUs, 29 complete and 0 interrupted iterations
+cadastro_fechado   [  78% ] 1/1 VUs  1m02.8s/1m20.0s
+compra_fechado     [  78% ] 5/5 VUs  1m02.8s/1m20.0s
+
+running (1m04.0s), 6/6 VUs, 29 complete and 0 interrupted iterations
+cadastro_fechado   [  80% ] 1/1 VUs  1m03.8s/1m20.0s
+compra_fechado     [  80% ] 5/5 VUs  1m03.8s/1m20.0s
+
+running (1m05.0s), 6/6 VUs, 30 complete and 0 interrupted iterations
+cadastro_fechado   [  81% ] 1/1 VUs  1m04.8s/1m20.0s
+compra_fechado     [  81% ] 5/5 VUs  1m04.8s/1m20.0s
+
+running (1m06.0s), 6/6 VUs, 31 complete and 0 interrupted iterations
+cadastro_fechado   [  82% ] 1/1 VUs  1m05.8s/1m20.0s
+compra_fechado     [  82% ] 5/5 VUs  1m05.8s/1m20.0s
+
+running (1m07.0s), 6/6 VUs, 32 complete and 0 interrupted iterations
+cadastro_fechado   [  83% ] 1/1 VUs  1m06.8s/1m20.0s
+compra_fechado     [  83% ] 5/5 VUs  1m06.8s/1m20.0s
+
+running (1m08.0s), 5/6 VUs, 33 complete and 0 interrupted iterations
+cadastro_fechado   [  85% ] 1/1 VUs  1m07.8s/1m20.0s
+compra_fechado     [  85% ] 4/5 VUs  1m07.8s/1m20.0s
+
+running (1m09.0s), 5/6 VUs, 33 complete and 0 interrupted iterations
+cadastro_fechado   [  86% ] 1/1 VUs  1m08.8s/1m20.0s
+compra_fechado     [  86% ] 4/5 VUs  1m08.8s/1m20.0s
+
+running (1m10.0s), 5/6 VUs, 34 complete and 0 interrupted iterations
+cadastro_fechado   [  87% ] 1/1 VUs  1m09.8s/1m20.0s
+compra_fechado     [  87% ] 4/5 VUs  1m09.8s/1m20.0s
+
+running (1m11.0s), 5/6 VUs, 35 complete and 0 interrupted iterations
+cadastro_fechado   [  88% ] 1/1 VUs  1m10.8s/1m20.0s
+compra_fechado     [  88% ] 4/5 VUs  1m10.8s/1m20.0s
+
+running (1m12.0s), 5/6 VUs, 36 complete and 0 interrupted iterations
+cadastro_fechado   [  90% ] 1/1 VUs  1m11.8s/1m20.0s
+compra_fechado     [  90% ] 4/5 VUs  1m11.8s/1m20.0s
+
+running (1m13.0s), 5/6 VUs, 36 complete and 0 interrupted iterations
+cadastro_fechado   [  91% ] 1/1 VUs  1m12.8s/1m20.0s
+compra_fechado     [  91% ] 4/5 VUs  1m12.8s/1m20.0s
+
+running (1m14.0s), 5/6 VUs, 36 complete and 0 interrupted iterations
+cadastro_fechado   [  92% ] 1/1 VUs  1m13.8s/1m20.0s
+compra_fechado     [  92% ] 4/5 VUs  1m13.8s/1m20.0s
+
+running (1m15.0s), 5/6 VUs, 37 complete and 0 interrupted iterations
+cadastro_fechado   [  93% ] 1/1 VUs  1m14.8s/1m20.0s
+compra_fechado     [  93% ] 4/5 VUs  1m14.8s/1m20.0s
+
+running (1m16.0s), 5/6 VUs, 37 complete and 0 interrupted iterations
+cadastro_fechado   [  95% ] 1/1 VUs  1m15.8s/1m20.0s
+compra_fechado     [  95% ] 4/5 VUs  1m15.8s/1m20.0s
+
+running (1m17.0s), 5/6 VUs, 37 complete and 0 interrupted iterations
+cadastro_fechado   [  96% ] 1/1 VUs  1m16.8s/1m20.0s
+compra_fechado     [  96% ] 4/5 VUs  1m16.8s/1m20.0s
+
+running (1m18.0s), 4/6 VUs, 38 complete and 0 interrupted iterations
+cadastro_fechado   [  97% ] 1/1 VUs  1m17.8s/1m20.0s
+compra_fechado     [  97% ] 3/5 VUs  1m17.8s/1m20.0s
+
+running (1m19.0s), 4/6 VUs, 39 complete and 0 interrupted iterations
+cadastro_fechado   [  98% ] 1/1 VUs  1m18.8s/1m20.0s
+compra_fechado     [  98% ] 3/5 VUs  1m18.8s/1m20.0s
+
+running (1m20.0s), 4/6 VUs, 40 complete and 0 interrupted iterations
+cadastro_fechado   [ 100% ] 1/1 VUs  1m19.8s/1m20.0s
+compra_fechado     [ 100% ] 3/5 VUs  1m19.8s/1m20.0s
+
+running (1m21.0s), 4/6 VUs, 40 complete and 0 interrupted iterations
+cadastro_fechado ↓ [ 100% ] 1/1 VUs  1m20s
+compra_fechado   ↓ [ 100% ] 3/5 VUs  1m20s
+
+running (1m22.0s), 4/6 VUs, 40 complete and 0 interrupted iterations
+cadastro_fechado ↓ [ 100% ] 1/1 VUs  1m20s
+compra_fechado   ↓ [ 100% ] 3/5 VUs  1m20s
+
+running (1m23.0s), 2/6 VUs, 42 complete and 0 interrupted iterations
+cadastro_fechado ✓ [ 100% ] 0/1 VUs  1m20s
+compra_fechado   ↓ [ 100% ] 3/5 VUs  1m20s
+
+running (1m24.0s), 1/6 VUs, 43 complete and 0 interrupted iterations
+cadastro_fechado ✓ [ 100% ] 0/1 VUs  1m20s
+compra_fechado   ↓ [ 100% ] 3/5 VUs  1m20s
+
+running (1m25.0s), 1/6 VUs, 43 complete and 0 interrupted iterations
+cadastro_fechado ✓ [ 100% ] 0/1 VUs  1m20s
+compra_fechado   ↓ [ 100% ] 3/5 VUs  1m20s
+
+running (1m26.0s), 1/6 VUs, 43 complete and 0 interrupted iterations
+cadastro_fechado ✓ [ 100% ] 0/1 VUs  1m20s
+compra_fechado   ↓ [ 100% ] 3/5 VUs  1m20s
+
+running (1m27.0s), 1/6 VUs, 43 complete and 0 interrupted iterations
+cadastro_fechado ✓ [ 100% ] 0/1 VUs  1m20s
+compra_fechado   ↓ [ 100% ] 3/5 VUs  1m20s
+
+running (1m28.0s), 1/6 VUs, 43 complete and 0 interrupted iterations
+cadastro_fechado ✓ [ 100% ] 0/1 VUs  1m20s
+compra_fechado   ↓ [ 100% ] 3/5 VUs  1m20s
+
+running (1m29.0s), 1/6 VUs, 43 complete and 0 interrupted iterations
+cadastro_fechado ✓ [ 100% ] 0/1 VUs  1m20s
+compra_fechado   ↓ [ 100% ] 3/5 VUs  1m20s
+
+running (1m30.0s), 1/6 VUs, 43 complete and 0 interrupted iterations
+cadastro_fechado ✓ [ 100% ] 0/1 VUs  1m20s
+compra_fechado   ↓ [ 100% ] 3/5 VUs  1m20s
+
+running (1m31.0s), 1/6 VUs, 43 complete and 0 interrupted iterations
+cadastro_fechado ✓ [ 100% ] 0/1 VUs  1m20s
+compra_fechado   ↓ [ 100% ] 3/5 VUs  1m20s
+
+running (1m32.0s), 1/6 VUs, 43 complete and 0 interrupted iterations
+cadastro_fechado ✓ [ 100% ] 0/1 VUs  1m20s
+compra_fechado   ↓ [ 100% ] 3/5 VUs  1m20s
+time="2026-12-13T18:59:46-03:00" level=info msg="[teardown] token do setup ainda válido: true | início: 2026-12-13T21:58:14.591Z" source=console
+
+=== Resumo por endpoint (SLO: média <= 400 ms | erros da aplicação <= 1%) ===
+endpoint                  reqs   avg ms   p95 ms   max ms   app err  script  transp  SLO avg SLO err
+GET /status               1      18.0     18.0     18.0     0.00%    0.00%   0.00%   OK      OK
+POST /auth/register       21     29.4     46.2     58.6     0.00%    0.00%   0.00%   OK      OK
+POST /auth/login          22     26.6     45.0     45.4     0.00%    0.00%   0.00%   OK      OK
+GET /auth/me              23     2.0      4.4      8.7      0.00%    0.00%   0.00%   OK      OK
+GET /users/me             16     0.9      1.4      1.6      0.00%    0.00%   0.00%   OK      OK
+GET /categories           1      0.2      0.2      0.2      0.00%    0.00%   0.00%   OK      OK
+GET /products             3      52.3     53.1     53.2     0.00%    0.00%   0.00%   OK      OK
+GET /products/:id         28     2.0      2.3      14.0     0.00%    0.00%   0.00%   OK      OK
+GET /products/:id/stock   28     0.7      1.1      1.2      0.00%    0.00%   0.00%   OK      OK
+GET /search/products      28     54.5     58.7     60.6     0.00%    0.00%   0.00%   OK      OK
+GET /cart                 56     1.1      2.4      2.6      0.00%    0.00%   0.00%   OK      OK
+POST /cart/items          28     1.0      1.6      1.8      0.00%    0.00%   0.00%   OK      OK
+POST /orders              28     53.4     55.3     58.9     0.00%    0.00%   0.00%   OK      OK
+GET /orders               28     53.5     54.9     55.0     0.00%    0.00%   0.00%   OK      OK
+GET /orders/:id           28     1.3      1.9      1.9      0.00%    0.00%   0.00%   OK      OK
+
+http_reqs: 339 (3.68/s) | iterations: 44 | dropped_iterations: 0
+checks: 100.00% | app_errors: 0.00% | script_errors: 0.00% | transport_errors: 0.00%
+users_registered: 21 | cart_items_added: 28 | orders_created: 28 | orders_failed: 0 | stock_guard_skips: 0
+
+Todos os thresholds foram atendidos.
+
+running (1m32.1s), 0/6 VUs, 44 complete and 0 interrupted iterations
+cadastro_fechado ✓ [ 100% ] 0/1 VUs  1m20s
+compra_fechado   ✓ [ 100% ] 0/5 VUs  1m20s
