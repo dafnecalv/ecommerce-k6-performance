@@ -1,0 +1,122 @@
+[
+  {
+    "id": "busca-01",
+    "q": "notebook",
+    "category": "Electronics",
+    "minPrice": 40,
+    "maxPrice": 2000,
+    "limit": 10,
+    "expectedMinTotal": 1
+  },
+  {
+    "id": "busca-02",
+    "q": "smartphone",
+    "category": "Computers",
+    "minPrice": 500,
+    "maxPrice": 3000,
+    "limit": 10,
+    "expectedMinTotal": 1
+  },
+  {
+    "id": "busca-03",
+    "q": "headphone",
+    "category": "Smartphones",
+    "minPrice": 1000,
+    "maxPrice": 5000,
+    "limit": 10,
+    "expectedMinTotal": 1
+  },
+  {
+    "id": "busca-04",
+    "q": "keyboard",
+    "category": "Gaming",
+    "minPrice": 100,
+    "maxPrice": 2500,
+    "limit": 10,
+    "expectedMinTotal": 1
+  },
+  {
+    "id": "busca-05",
+    "q": "monitor",
+    "category": "Books",
+    "minPrice": 200,
+    "maxPrice": 4000,
+    "limit": 10,
+    "expectedMinTotal": 1
+  },
+  {
+    "id": "busca-06",
+    "q": "livro",
+    "category": "Home",
+    "minPrice": 40,
+    "maxPrice": 2000,
+    "limit": 10,
+    "expectedMinTotal": 1
+  },
+  {
+    "id": "busca-07",
+    "q": "cadeira",
+    "category": "Sports",
+    "minPrice": 500,
+    "maxPrice": 3000,
+    "limit": 10,
+    "expectedMinTotal": 1
+  },
+  {
+    "id": "busca-08",
+    "q": "camera",
+    "category": "Audio",
+    "minPrice": 1000,
+    "maxPrice": 5000,
+    "limit": 10,
+    "expectedMinTotal": 1
+  },
+  {
+    "id": "busca-09",
+    "q": "smart tv",
+    "category": "Kitchen",
+    "minPrice": 100,
+    "maxPrice": 2500,
+    "limit": 10,
+    "expectedMinTotal": 1
+  },
+  {
+    "id": "busca-10",
+    "q": "running shoes",
+    "category": "Fashion",
+    "minPrice": 200,
+    "maxPrice": 4000,
+    "limit": 10,
+    "expectedMinTotal": 1
+  },
+  {
+    "id": "busca-livre-01",
+    "q": "notebook",
+    "limit": 20,
+    "expectedMinTotal": 1
+  },
+  {
+    "id": "busca-livre-02",
+    "q": "camera",
+    "limit": 20,
+    "expectedMinTotal": 1
+  },
+  {
+    "id": "busca-livre-03",
+    "q": "monitor",
+    "limit": 20,
+    "expectedMinTotal": 1
+  },
+  {
+    "id": "busca-livre-04",
+    "q": "shoes",
+    "limit": 20,
+    "expectedMinTotal": 1
+  },
+  {
+    "id": "busca-livre-05",
+    "q": "cadeira",
+    "limit": 20,
+    "expectedMinTotal": 1
+  }
+]

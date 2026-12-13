@@ -1,0 +1,520 @@
+E-commerce Performance Lab API disponível em http://localhost:3000
+[2026-12-12T21:21:26.117Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:21:28.837Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:21:29.063Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:21:30.880Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:21:31.631Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:21:34.886Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:52:50)
+[2026-12-12T21:21:36.113Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:21:36.283Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:21:37.007Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:21:37.640Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:21:38.113Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:21:38.335Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:21:41.936Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:21:42.583Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:21:42.860Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:21:43.245Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:21:43.271Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:21:43.511Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:52:50)
+[2026-12-12T21:21:44.305Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:21:44.387Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:52:50)
+[2026-12-12T21:21:44.454Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:21:44.720Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:52:50)
+[2026-12-12T21:21:47.341Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:21:47.598Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:21:48.335Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:21:49.162Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:21:49.519Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:21:49.753Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:21:50.054Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:52:50)
+[2026-12-12T21:21:50.395Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:52:50)
+[2026-12-12T21:21:51.261Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:21:51.387Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:21:51.534Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:21:51.946Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:52:50)
+[2026-12-12T21:21:51.956Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:21:51.961Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:21:53.338Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:21:53.854Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:21:54.298Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:21:54.653Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:21:54.858Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:21:57.229Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:21:57.729Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:21:58.063Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:21:58.882Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:00.163Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:01.212Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:01.385Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at runNextTicks (node:internal/process/task_queues:64:5)
+    at listOnTimeout (node:internal/timers:547:9)
+    at process.processTimers (node:internal/timers:521:7)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:01.649Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:02.364Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:02.586Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:52:50)
+[2026-12-12T21:22:03.000Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:03.657Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:03.767Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:05.732Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:06.646Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:07.173Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:07.205Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:07.721Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:08.104Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:09.112Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:09.437Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:09.576Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:52:50)
+[2026-12-12T21:22:11.145Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:11.155Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:11.673Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:52:50)
+[2026-12-12T21:22:11.913Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:12.242Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:12.404Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:12.654Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:13.280Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:14.370Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:15.350Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:18.024Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:18.283Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:18.534Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:18.665Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:18.822Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:19.205Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:19.615Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:19.632Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:19.894Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:20.001Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:20.431Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:52:50)
+[2026-12-12T21:22:20.526Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:22.755Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:23.109Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:23.752Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:23.969Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:24.374Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:25.522Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:52:50)
+[2026-12-12T21:22:25.705Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:26.249Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:26.425Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:26.792Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:52:50)
+[2026-12-12T21:22:28.132Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:52:50)
+[2026-12-12T21:22:28.392Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:28.915Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:52:50)
+[2026-12-12T21:22:30.231Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:30.435Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:31.226Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:31.495Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:52:50)
+[2026-12-12T21:22:31.921Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:32.045Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:32.653Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:32.745Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:32.925Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:33.405Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:34.176Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:34.673Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:34.759Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:35.388Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:35.578Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:52:50)
+[2026-12-12T21:22:35.618Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:36.309Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:36.664Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:37.122Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:39.158Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:40.130Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:52:50)
+[2026-12-12T21:22:43.247Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:43.446Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:43.480Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:43.520Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:43.945Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:44.825Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:52:50)
+[2026-12-12T21:22:44.885Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:45.175Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:52:50)
+[2026-12-12T21:22:45.990Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:46.021Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:46.094Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:52:50)
+[2026-12-12T21:22:46.221Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:46.716Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:46.791Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:47.645Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:47.917Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at runNextTicks (node:internal/process/task_queues:64:5)
+    at listOnTimeout (node:internal/timers:547:9)
+    at process.processTimers (node:internal/timers:521:7)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:47.917Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:48.492Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:52:50)
+[2026-12-12T21:22:48.761Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:48.763Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:52:50)
+[2026-12-12T21:22:49.040Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:52:50)
+[2026-12-12T21:22:49.861Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:51.954Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:52:50)
+[2026-12-12T21:22:52.890Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:53.764Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:56.398Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:56.593Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:57.773Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:52:50)
+[2026-12-12T21:22:57.808Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:58.215Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:58.431Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:58.452Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:58.925Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:59.465Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:22:59.840Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:23:00.508Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:23:01.042Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:23:01.699Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:23:02.672Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:23:02.699Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at runNextTicks (node:internal/process/task_queues:64:5)
+    at listOnTimeout (node:internal/timers:547:9)
+    at process.processTimers (node:internal/timers:521:7)
+    at async Object.fn (/home/claude/api/src/app.js:52:50)
+[2026-12-12T21:23:06.601Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:23:07.072Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:23:08.302Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:23:10.019Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:23:10.126Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:23:10.620Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:23:10.694Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:23:12.213Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:23:12.969Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at runNextTicks (node:internal/process/task_queues:64:5)
+    at listOnTimeout (node:internal/timers:547:9)
+    at process.processTimers (node:internal/timers:521:7)
+    at async Object.fn (/home/claude/api/src/app.js:51:51)
+[2026-12-12T21:23:15.286Z] Error: Falha temporária ao processar a solicitação
+    at applyProfile (/home/claude/api/src/utils/performance.js:10:52)
+    at async Object.fn (/home/claude/api/src/app.js:52:50)

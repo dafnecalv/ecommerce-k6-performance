@@ -1,0 +1,179 @@
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+     execution: local
+        script: test/k6/tests/smoke.test.js
+ web dashboard: http://127.0.0.1:5665
+        output: json (test/k6/results/smoke-01/raw-metrics.json.gz)
+
+     scenarios: (100.00%) 1 scenario, 1 max VUs, 2m30s max duration (incl. graceful stop):
+              * smoke: 2 iterations for each of 1 VUs (maxDuration: 2m0s, exec: smokeJourney, gracefulStop: 30s)
+
+time="2026-12-12T18:18:15-03:00" level=info msg="[setup] RUN_ID=smoke-01 | pool=240 produtos | dataset=15 linhas" source=console
+
+running (0m01.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+smoke   [   0% ] 1 VUs  0m00.8s/2m0s  0/2 iters, 2 per VU
+
+running (0m02.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+smoke   [   0% ] 1 VUs  0m01.8s/2m0s  0/2 iters, 2 per VU
+
+running (0m03.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+smoke   [   0% ] 1 VUs  0m02.8s/2m0s  0/2 iters, 2 per VU
+
+running (0m04.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+smoke   [   0% ] 1 VUs  0m03.8s/2m0s  0/2 iters, 2 per VU
+
+running (0m05.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+smoke   [   0% ] 1 VUs  0m04.8s/2m0s  0/2 iters, 2 per VU
+
+running (0m06.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+smoke   [   0% ] 1 VUs  0m05.8s/2m0s  0/2 iters, 2 per VU
+
+running (0m07.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+smoke   [   0% ] 1 VUs  0m06.8s/2m0s  0/2 iters, 2 per VU
+
+running (0m08.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+smoke   [   0% ] 1 VUs  0m07.8s/2m0s  0/2 iters, 2 per VU
+
+running (0m09.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+smoke   [   0% ] 1 VUs  0m08.8s/2m0s  0/2 iters, 2 per VU
+
+running (0m10.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+smoke   [   0% ] 1 VUs  0m09.8s/2m0s  0/2 iters, 2 per VU
+
+running (0m11.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+smoke   [   0% ] 1 VUs  0m10.8s/2m0s  0/2 iters, 2 per VU
+
+running (0m12.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+smoke   [   0% ] 1 VUs  0m11.8s/2m0s  0/2 iters, 2 per VU
+
+running (0m13.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+smoke   [   0% ] 1 VUs  0m12.8s/2m0s  0/2 iters, 2 per VU
+
+running (0m14.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+smoke   [   0% ] 1 VUs  0m13.8s/2m0s  0/2 iters, 2 per VU
+
+running (0m15.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+smoke   [   0% ] 1 VUs  0m14.8s/2m0s  0/2 iters, 2 per VU
+
+running (0m16.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+smoke   [   0% ] 1 VUs  0m15.8s/2m0s  0/2 iters, 2 per VU
+
+running (0m17.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+smoke   [   0% ] 1 VUs  0m16.8s/2m0s  0/2 iters, 2 per VU
+
+running (0m18.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+smoke   [   0% ] 1 VUs  0m17.8s/2m0s  0/2 iters, 2 per VU
+
+running (0m19.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+smoke   [   0% ] 1 VUs  0m18.8s/2m0s  0/2 iters, 2 per VU
+
+running (0m20.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+smoke   [   0% ] 1 VUs  0m19.8s/2m0s  0/2 iters, 2 per VU
+
+running (0m21.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+smoke   [   0% ] 1 VUs  0m20.8s/2m0s  0/2 iters, 2 per VU
+
+running (0m22.0s), 1/1 VUs, 1 complete and 0 interrupted iterations
+smoke   [  50% ] 1 VUs  0m21.8s/2m0s  1/2 iters, 2 per VU
+
+running (0m23.0s), 1/1 VUs, 1 complete and 0 interrupted iterations
+smoke   [  50% ] 1 VUs  0m22.8s/2m0s  1/2 iters, 2 per VU
+
+running (0m24.0s), 1/1 VUs, 1 complete and 0 interrupted iterations
+smoke   [  50% ] 1 VUs  0m23.8s/2m0s  1/2 iters, 2 per VU
+
+running (0m25.0s), 1/1 VUs, 1 complete and 0 interrupted iterations
+smoke   [  50% ] 1 VUs  0m24.8s/2m0s  1/2 iters, 2 per VU
+
+running (0m26.0s), 1/1 VUs, 1 complete and 0 interrupted iterations
+smoke   [  50% ] 1 VUs  0m25.8s/2m0s  1/2 iters, 2 per VU
+
+running (0m27.0s), 1/1 VUs, 1 complete and 0 interrupted iterations
+smoke   [  50% ] 1 VUs  0m26.8s/2m0s  1/2 iters, 2 per VU
+
+running (0m28.0s), 1/1 VUs, 1 complete and 0 interrupted iterations
+smoke   [  50% ] 1 VUs  0m27.8s/2m0s  1/2 iters, 2 per VU
+
+running (0m29.0s), 1/1 VUs, 1 complete and 0 interrupted iterations
+smoke   [  50% ] 1 VUs  0m28.8s/2m0s  1/2 iters, 2 per VU
+
+running (0m30.0s), 1/1 VUs, 1 complete and 0 interrupted iterations
+smoke   [  50% ] 1 VUs  0m29.8s/2m0s  1/2 iters, 2 per VU
+
+running (0m31.0s), 1/1 VUs, 1 complete and 0 interrupted iterations
+smoke   [  50% ] 1 VUs  0m30.8s/2m0s  1/2 iters, 2 per VU
+
+running (0m32.0s), 1/1 VUs, 1 complete and 0 interrupted iterations
+smoke   [  50% ] 1 VUs  0m31.8s/2m0s  1/2 iters, 2 per VU
+
+running (0m33.0s), 1/1 VUs, 1 complete and 0 interrupted iterations
+smoke   [  50% ] 1 VUs  0m32.8s/2m0s  1/2 iters, 2 per VU
+
+running (0m34.0s), 1/1 VUs, 1 complete and 0 interrupted iterations
+smoke   [  50% ] 1 VUs  0m33.8s/2m0s  1/2 iters, 2 per VU
+
+running (0m35.0s), 1/1 VUs, 1 complete and 0 interrupted iterations
+smoke   [  50% ] 1 VUs  0m34.8s/2m0s  1/2 iters, 2 per VU
+
+running (0m36.0s), 1/1 VUs, 1 complete and 0 interrupted iterations
+smoke   [  50% ] 1 VUs  0m35.8s/2m0s  1/2 iters, 2 per VU
+
+running (0m37.0s), 1/1 VUs, 1 complete and 0 interrupted iterations
+smoke   [  50% ] 1 VUs  0m36.8s/2m0s  1/2 iters, 2 per VU
+
+running (0m38.0s), 1/1 VUs, 1 complete and 0 interrupted iterations
+smoke   [  50% ] 1 VUs  0m37.8s/2m0s  1/2 iters, 2 per VU
+
+running (0m39.0s), 1/1 VUs, 1 complete and 0 interrupted iterations
+smoke   [  50% ] 1 VUs  0m38.8s/2m0s  1/2 iters, 2 per VU
+
+running (0m40.0s), 1/1 VUs, 1 complete and 0 interrupted iterations
+smoke   [  50% ] 1 VUs  0m39.8s/2m0s  1/2 iters, 2 per VU
+
+running (0m41.0s), 1/1 VUs, 1 complete and 0 interrupted iterations
+smoke   [  50% ] 1 VUs  0m40.8s/2m0s  1/2 iters, 2 per VU
+
+running (0m42.0s), 1/1 VUs, 1 complete and 0 interrupted iterations
+smoke   [  50% ] 1 VUs  0m41.8s/2m0s  1/2 iters, 2 per VU
+
+running (0m43.0s), 1/1 VUs, 1 complete and 0 interrupted iterations
+smoke   [  50% ] 1 VUs  0m42.8s/2m0s  1/2 iters, 2 per VU
+
+running (0m44.0s), 1/1 VUs, 1 complete and 0 interrupted iterations
+smoke   [  50% ] 1 VUs  0m43.8s/2m0s  1/2 iters, 2 per VU
+
+running (0m45.0s), 1/1 VUs, 1 complete and 0 interrupted iterations
+smoke   [  50% ] 1 VUs  0m44.8s/2m0s  1/2 iters, 2 per VU
+time="2026-12-12T18:19:00-03:00" level=info msg="[teardown] token do setup ainda válido: true | início: 2026-12-12T21:18:15.442Z" source=console
+
+=== Resumo por endpoint (SLO: média <= 400 ms | erros da aplicação <= 1%) ===
+endpoint                  reqs   avg ms   p95 ms   max ms   app err  script  transp  SLO avg SLO err
+GET /status               1      2.2      2.2      2.2      0.00%    0.00%   0.00%   OK      OK
+POST /auth/register       3      4.8      5.5      5.6      0.00%    0.00%   0.00%   OK      OK
+POST /auth/login          4      4.6      5.5      5.6      0.00%    0.00%   0.00%   OK      OK
+GET /auth/me              5      0.7      0.9      0.9      0.00%    0.00%   0.00%   OK      OK
+GET /users/me             2      0.4      0.5      0.5      0.00%    0.00%   0.00%   OK      OK
+GET /categories           3      0.5      0.6      0.6      0.00%    0.00%   0.00%   OK      OK
+GET /products             5      51.2     51.6     51.6     0.00%    0.00%   0.00%   OK      OK
+GET /products/:id         4      1.1      1.7      1.7      0.00%    0.00%   0.00%   OK      OK
+GET /products/:id/stock   4      1.5      3.9      4.5      0.00%    0.00%   0.00%   OK      OK
+GET /search/products      4      52.1     53.6     53.9     0.00%    0.00%   0.00%   OK      OK
+GET /cart                 4      0.6      1.1      1.2      0.00%    0.00%   0.00%   OK      OK
+POST /cart/items          2      0.8      1.0      1.0      0.00%    0.00%   0.00%   OK      OK
+POST /orders              2      51.7     52.2     52.3     0.00%    0.00%   0.00%   OK      OK
+GET /orders               2      51.3     51.5     51.6     0.00%    0.00%   0.00%   OK      OK
+GET /orders/:id           2      0.5      0.6      0.6      0.00%    0.00%   0.00%   OK      OK
+
+http_reqs: 47 (1.04/s) | iterations: 2 | dropped_iterations: 0
+checks: 100.00% | app_errors: 0.00% | script_errors: 0.00% | transport_errors: 0.00%
+users_registered: 3 | cart_items_added: 2 | orders_created: 2 | orders_failed: 0 | stock_guard_skips: 0
+
+Todos os thresholds foram atendidos.
+
+running (0m45.0s), 0/1 VUs, 2 complete and 0 interrupted iterations
+smoke ✓ [ 100% ] 1 VUs  0m44.8s/2m0s  2/2 iters, 2 per VU

@@ -1,0 +1,775 @@
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+     execution: local
+        script: test/k6/tests/load.test.js
+ web dashboard: http://127.0.0.1:5665
+        output: json (test/k6/results/load-media-02/raw-metrics.json.gz)
+
+     scenarios: (100.00%) 3 scenarios, 123 max VUs, 2m30s max duration (incl. graceful stop):
+              * cadastro_fechado: Up to 3 looping VUs for 2m0s over 3 stages (gracefulRampDown: 30s, exec: onboardingJourney, gracefulStop: 30s)
+              * compra_fechado: Up to 20 looping VUs for 2m0s over 3 stages (gracefulRampDown: 30s, exec: purchaseJourney, gracefulStop: 30s)
+              * navegacao_aberto: 6.00 iterations/s for 2m0s (maxVUs: 20-100, exec: browseJourney, gracefulStop: 30s)
+
+time="2026-12-12T18:21:16-03:00" level=info msg="[setup] RUN_ID=load-media-02 | pool=240 produtos | dataset=15 linhas" source=console
+
+running (0m00.9s), 001/043 VUs, 4 complete and 0 interrupted iterations
+cadastro_fechado   [   1% ] 0/3 VUs      0m00.8s/2m00.0s
+compra_fechado     [   1% ] 00/20 VUs    0m00.8s/2m00.0s
+navegacao_aberto   [   1% ] 001/020 VUs  0m00.8s/2m0s  6.00 iters/s
+
+running (0m01.9s), 002/043 VUs, 10 complete and 0 interrupted iterations
+cadastro_fechado   [   1% ] 0/3 VUs      0m01.8s/2m00.0s
+compra_fechado     [   1% ] 01/20 VUs    0m01.8s/2m00.0s
+navegacao_aberto   [   1% ] 001/020 VUs  0m01.8s/2m0s  6.00 iters/s
+
+running (0m02.9s), 002/043 VUs, 16 complete and 0 interrupted iterations
+cadastro_fechado   [   2% ] 0/3 VUs      0m02.8s/2m00.0s
+compra_fechado     [   2% ] 01/20 VUs    0m02.8s/2m00.0s
+navegacao_aberto   [   2% ] 001/020 VUs  0m02.8s/2m0s  6.00 iters/s
+
+running (0m03.9s), 003/043 VUs, 22 complete and 0 interrupted iterations
+cadastro_fechado   [   3% ] 0/3 VUs      0m03.8s/2m00.0s
+compra_fechado     [   3% ] 02/20 VUs    0m03.8s/2m00.0s
+navegacao_aberto   [   3% ] 001/020 VUs  0m03.8s/2m0s  6.00 iters/s
+
+running (0m04.9s), 004/043 VUs, 28 complete and 0 interrupted iterations
+cadastro_fechado   [   4% ] 0/3 VUs      0m04.8s/2m00.0s
+compra_fechado     [   4% ] 03/20 VUs    0m04.8s/2m00.0s
+navegacao_aberto   [   4% ] 001/020 VUs  0m04.8s/2m0s  6.00 iters/s
+
+running (0m05.9s), 004/043 VUs, 34 complete and 0 interrupted iterations
+cadastro_fechado   [   5% ] 0/3 VUs      0m05.8s/2m00.0s
+compra_fechado     [   5% ] 03/20 VUs    0m05.8s/2m00.0s
+navegacao_aberto   [   5% ] 001/020 VUs  0m05.8s/2m0s  6.00 iters/s
+
+running (0m06.9s), 005/043 VUs, 40 complete and 0 interrupted iterations
+cadastro_fechado   [   6% ] 0/3 VUs      0m06.8s/2m00.0s
+compra_fechado     [   6% ] 04/20 VUs    0m06.8s/2m00.0s
+navegacao_aberto   [   6% ] 001/020 VUs  0m06.8s/2m0s  6.00 iters/s
+
+running (0m07.9s), 006/043 VUs, 46 complete and 0 interrupted iterations
+cadastro_fechado   [   6% ] 0/3 VUs      0m07.8s/2m00.0s
+compra_fechado     [   6% ] 05/20 VUs    0m07.8s/2m00.0s
+navegacao_aberto   [   6% ] 001/020 VUs  0m07.8s/2m0s  6.00 iters/s
+
+running (0m08.9s), 006/043 VUs, 52 complete and 0 interrupted iterations
+cadastro_fechado   [   7% ] 0/3 VUs      0m08.8s/2m00.0s
+compra_fechado     [   7% ] 05/20 VUs    0m08.8s/2m00.0s
+navegacao_aberto   [   7% ] 001/020 VUs  0m08.8s/2m0s  6.00 iters/s
+time="2026-12-12T18:21:26-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":21,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+
+running (0m09.9s), 007/043 VUs, 58 complete and 0 interrupted iterations
+cadastro_fechado   [   8% ] 0/3 VUs      0m09.8s/2m00.0s
+compra_fechado     [   8% ] 06/20 VUs    0m09.8s/2m00.0s
+navegacao_aberto   [   8% ] 001/020 VUs  0m09.8s/2m0s  6.00 iters/s
+
+running (0m10.9s), 009/043 VUs, 64 complete and 0 interrupted iterations
+cadastro_fechado   [   9% ] 1/3 VUs      0m10.8s/2m00.0s
+compra_fechado     [   9% ] 07/20 VUs    0m10.8s/2m00.0s
+navegacao_aberto   [   9% ] 001/020 VUs  0m10.8s/2m0s  6.00 iters/s
+
+running (0m11.9s), 010/043 VUs, 69 complete and 0 interrupted iterations
+cadastro_fechado   [  10% ] 1/3 VUs      0m11.8s/2m00.0s
+compra_fechado     [  10% ] 07/20 VUs    0m11.8s/2m00.0s
+navegacao_aberto   [  10% ] 002/020 VUs  0m11.8s/2m0s  6.00 iters/s
+time="2026-12-12T18:21:28-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":23,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+time="2026-12-12T18:21:29-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":22,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+
+running (0m12.9s), 010/043 VUs, 77 complete and 0 interrupted iterations
+cadastro_fechado   [  11% ] 1/3 VUs      0m12.8s/2m00.0s
+compra_fechado     [  11% ] 08/20 VUs    0m12.8s/2m00.0s
+navegacao_aberto   [  11% ] 001/020 VUs  0m12.8s/2m0s  6.00 iters/s
+
+running (0m13.9s), 011/043 VUs, 84 complete and 0 interrupted iterations
+cadastro_fechado   [  11% ] 1/3 VUs      0m13.8s/2m00.0s
+compra_fechado     [  11% ] 09/20 VUs    0m13.8s/2m00.0s
+navegacao_aberto   [  11% ] 001/020 VUs  0m13.8s/2m0s  6.00 iters/s
+time="2026-12-12T18:21:30-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":24,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+
+running (0m14.9s), 011/043 VUs, 90 complete and 0 interrupted iterations
+cadastro_fechado   [  12% ] 1/3 VUs      0m14.8s/2m00.0s
+compra_fechado     [  12% ] 09/20 VUs    0m14.8s/2m00.0s
+navegacao_aberto   [  12% ] 001/020 VUs  0m14.8s/2m0s  6.00 iters/s
+time="2026-12-12T18:21:31-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":26,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+
+running (0m15.9s), 012/043 VUs, 96 complete and 0 interrupted iterations
+cadastro_fechado   [  13% ] 1/3 VUs      0m15.8s/2m00.0s
+compra_fechado     [  13% ] 10/20 VUs    0m15.8s/2m00.0s
+navegacao_aberto   [  13% ] 001/020 VUs  0m15.8s/2m0s  6.00 iters/s
+
+running (0m16.9s), 013/043 VUs, 103 complete and 0 interrupted iterations
+cadastro_fechado   [  14% ] 1/3 VUs      0m16.8s/2m00.0s
+compra_fechado     [  14% ] 11/20 VUs    0m16.8s/2m00.0s
+navegacao_aberto   [  14% ] 001/020 VUs  0m16.8s/2m0s  6.00 iters/s
+
+running (0m17.9s), 013/043 VUs, 110 complete and 0 interrupted iterations
+cadastro_fechado   [  15% ] 1/3 VUs      0m17.8s/2m00.0s
+compra_fechado     [  15% ] 11/20 VUs    0m17.8s/2m00.0s
+navegacao_aberto   [  15% ] 001/020 VUs  0m17.8s/2m0s  6.00 iters/s
+time="2026-12-12T18:21:34-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"GET /orders\",\"method\":\"GET\",\"url\":\"http://localhost:3000/orders?status=PENDING\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":25,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+
+running (0m18.9s), 014/043 VUs, 118 complete and 0 interrupted iterations
+cadastro_fechado   [  16% ] 1/3 VUs      0m18.8s/2m00.0s
+compra_fechado     [  16% ] 12/20 VUs    0m18.8s/2m00.0s
+navegacao_aberto   [  16% ] 001/020 VUs  0m18.8s/2m0s  6.00 iters/s
+time="2026-12-12T18:21:36-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":29,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+time="2026-12-12T18:21:36-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":27,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+
+running (0m19.9s), 015/043 VUs, 125 complete and 0 interrupted iterations
+cadastro_fechado   [  16% ] 1/3 VUs      0m19.8s/2m00.0s
+compra_fechado     [  16% ] 13/20 VUs    0m19.8s/2m00.0s
+navegacao_aberto   [  16% ] 001/020 VUs  0m19.8s/2m0s  6.00 iters/s
+time="2026-12-12T18:21:37-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":21,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+
+running (0m20.9s), 016/043 VUs, 132 complete and 0 interrupted iterations
+cadastro_fechado   [  17% ] 2/3 VUs      0m20.8s/2m00.0s
+compra_fechado     [  17% ] 13/20 VUs    0m20.8s/2m00.0s
+navegacao_aberto   [  17% ] 001/020 VUs  0m20.8s/2m0s  6.00 iters/s
+time="2026-12-12T18:21:37-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":31,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+time="2026-12-12T18:21:38-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":30,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+
+running (0m21.9s), 017/043 VUs, 139 complete and 0 interrupted iterations
+cadastro_fechado   [  18% ] 2/3 VUs      0m21.8s/2m00.0s
+compra_fechado     [  18% ] 14/20 VUs    0m21.8s/2m00.0s
+navegacao_aberto   [  18% ] 001/020 VUs  0m21.8s/2m0s  6.00 iters/s
+time="2026-12-12T18:21:38-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":22,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+
+running (0m22.9s), 018/043 VUs, 146 complete and 0 interrupted iterations
+cadastro_fechado   [  19% ] 2/3 VUs      0m22.8s/2m00.0s
+compra_fechado     [  19% ] 15/20 VUs    0m22.8s/2m00.0s
+navegacao_aberto   [  19% ] 001/020 VUs  0m22.8s/2m0s  6.00 iters/s
+
+running (0m23.9s), 018/043 VUs, 153 complete and 0 interrupted iterations
+cadastro_fechado   [  20% ] 2/3 VUs      0m23.8s/2m00.0s
+compra_fechado     [  20% ] 15/20 VUs    0m23.8s/2m00.0s
+navegacao_aberto   [  20% ] 001/020 VUs  0m23.8s/2m0s  6.00 iters/s
+
+running (0m24.9s), 019/043 VUs, 162 complete and 0 interrupted iterations
+cadastro_fechado   [  21% ] 2/3 VUs      0m24.8s/2m00.0s
+compra_fechado     [  21% ] 16/20 VUs    0m24.8s/2m00.0s
+navegacao_aberto   [  21% ] 001/020 VUs  0m24.8s/2m0s  6.00 iters/s
+time="2026-12-12T18:21:41-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":23,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+
+running (0m25.9s), 020/043 VUs, 171 complete and 0 interrupted iterations
+cadastro_fechado   [  21% ] 2/3 VUs      0m25.8s/2m00.0s
+compra_fechado     [  21% ] 17/20 VUs    0m25.8s/2m00.0s
+navegacao_aberto   [  21% ] 001/020 VUs  0m25.8s/2m0s  6.00 iters/s
+time="2026-12-12T18:21:42-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":32,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+time="2026-12-12T18:21:42-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":25,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+time="2026-12-12T18:21:43-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":26,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+time="2026-12-12T18:21:43-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":33,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+
+running (0m26.9s), 020/043 VUs, 177 complete and 0 interrupted iterations
+cadastro_fechado   [  22% ] 2/3 VUs      0m26.8s/2m00.0s
+compra_fechado     [  22% ] 17/20 VUs    0m26.8s/2m00.0s
+navegacao_aberto   [  22% ] 001/020 VUs  0m26.8s/2m0s  6.00 iters/s
+time="2026-12-12T18:21:43-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"GET /orders\",\"method\":\"GET\",\"url\":\"http://localhost:3000/orders?status=PENDING\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":23,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+
+running (0m27.9s), 021/043 VUs, 184 complete and 0 interrupted iterations
+cadastro_fechado   [  23% ] 2/3 VUs      0m27.8s/2m00.0s
+compra_fechado     [  23% ] 18/20 VUs    0m27.8s/2m00.0s
+navegacao_aberto   [  23% ] 001/020 VUs  0m27.8s/2m0s  6.00 iters/s
+time="2026-12-12T18:21:44-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":35,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+time="2026-12-12T18:21:44-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"GET /orders\",\"method\":\"GET\",\"url\":\"http://localhost:3000/orders?status=PENDING\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":26,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+time="2026-12-12T18:21:44-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":24,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+time="2026-12-12T18:21:44-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"GET /orders\",\"method\":\"GET\",\"url\":\"http://localhost:3000/orders?status=PENDING\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":32,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+
+running (0m28.9s), 022/043 VUs, 191 complete and 0 interrupted iterations
+cadastro_fechado   [  24% ] 2/3 VUs      0m28.8s/2m00.0s
+compra_fechado     [  24% ] 19/20 VUs    0m28.8s/2m00.0s
+navegacao_aberto   [  24% ] 001/020 VUs  0m28.8s/2m0s  6.00 iters/s
+
+running (0m29.9s), 022/043 VUs, 200 complete and 0 interrupted iterations
+cadastro_fechado   [  25% ] 2/3 VUs      0m29.8s/2m00.0s
+compra_fechado     [  25% ] 19/20 VUs    0m29.8s/2m00.0s
+navegacao_aberto   [  25% ] 001/020 VUs  0m29.8s/2m0s  6.00 iters/s
+
+running (0m30.9s), 024/043 VUs, 209 complete and 0 interrupted iterations
+cadastro_fechado   [  26% ] 3/3 VUs      0m30.8s/2m00.0s
+compra_fechado     [  26% ] 20/20 VUs    0m30.8s/2m00.0s
+navegacao_aberto   [  26% ] 001/020 VUs  0m30.8s/2m0s  6.00 iters/s
+time="2026-12-12T18:21:47-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":37,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+time="2026-12-12T18:21:47-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":29,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+
+running (0m31.9s), 024/043 VUs, 215 complete and 0 interrupted iterations
+cadastro_fechado   [  26% ] 3/3 VUs      0m31.8s/2m00.0s
+compra_fechado     [  26% ] 20/20 VUs    0m31.8s/2m00.0s
+navegacao_aberto   [  26% ] 001/020 VUs  0m31.8s/2m0s  6.00 iters/s
+time="2026-12-12T18:21:48-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":21,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+time="2026-12-12T18:21:49-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":27,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+
+running (0m32.9s), 024/043 VUs, 223 complete and 0 interrupted iterations
+cadastro_fechado   [  27% ] 3/3 VUs      0m32.8s/2m00.0s
+compra_fechado     [  27% ] 20/20 VUs    0m32.8s/2m00.0s
+navegacao_aberto   [  27% ] 001/020 VUs  0m32.8s/2m0s  6.00 iters/s
+time="2026-12-12T18:21:49-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":39,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+time="2026-12-12T18:21:49-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":38,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+time="2026-12-12T18:21:50-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"GET /orders\",\"method\":\"GET\",\"url\":\"http://localhost:3000/orders?status=PENDING\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":29,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+
+running (0m33.9s), 024/043 VUs, 232 complete and 0 interrupted iterations
+cadastro_fechado   [  28% ] 3/3 VUs      0m33.8s/2m00.0s
+compra_fechado     [  28% ] 20/20 VUs    0m33.8s/2m00.0s
+navegacao_aberto   [  28% ] 001/020 VUs  0m33.8s/2m0s  6.00 iters/s
+time="2026-12-12T18:21:50-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"GET /orders\",\"method\":\"GET\",\"url\":\"http://localhost:3000/orders?status=PENDING\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":31,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+time="2026-12-12T18:21:51-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":40,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+
+running (0m34.9s), 024/043 VUs, 238 complete and 0 interrupted iterations
+cadastro_fechado   [  29% ] 3/3 VUs      0m34.8s/2m00.0s
+compra_fechado     [  29% ] 20/20 VUs    0m34.8s/2m00.0s
+navegacao_aberto   [  29% ] 001/020 VUs  0m34.8s/2m0s  6.00 iters/s
+time="2026-12-12T18:21:51-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":22,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+time="2026-12-12T18:21:51-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":30,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+time="2026-12-12T18:21:51-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"GET /orders\",\"method\":\"GET\",\"url\":\"http://localhost:3000/orders?status=PENDING\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":39,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+time="2026-12-12T18:21:51-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":23,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+time="2026-12-12T18:21:51-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":41,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+
+running (0m35.9s), 024/043 VUs, 247 complete and 0 interrupted iterations
+cadastro_fechado   [  30% ] 3/3 VUs      0m35.8s/2m00.0s
+compra_fechado     [  30% ] 20/20 VUs    0m35.8s/2m00.0s
+navegacao_aberto   [  30% ] 001/020 VUs  0m35.8s/2m0s  6.00 iters/s
+
+running (0m36.9s), 024/043 VUs, 256 complete and 0 interrupted iterations
+cadastro_fechado   [  31% ] 3/3 VUs      0m36.8s/2m00.0s
+compra_fechado     [  31% ] 20/20 VUs    0m36.8s/2m00.0s
+navegacao_aberto   [  31% ] 001/020 VUs  0m36.8s/2m0s  6.00 iters/s
+time="2026-12-12T18:21:53-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":43,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+time="2026-12-12T18:21:53-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":25,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+
+running (0m37.9s), 024/043 VUs, 266 complete and 0 interrupted iterations
+cadastro_fechado   [  31% ] 3/3 VUs      0m37.8s/2m00.0s
+compra_fechado     [  31% ] 20/20 VUs    0m37.8s/2m00.0s
+navegacao_aberto   [  31% ] 001/020 VUs  0m37.8s/2m0s  6.00 iters/s
+time="2026-12-12T18:21:54-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":34,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+time="2026-12-12T18:21:54-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":26,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+time="2026-12-12T18:21:54-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":32,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+
+running (0m38.9s), 024/043 VUs, 274 complete and 0 interrupted iterations
+cadastro_fechado   [  32% ] 3/3 VUs      0m38.8s/2m00.0s
+compra_fechado     [  32% ] 20/20 VUs    0m38.8s/2m00.0s
+navegacao_aberto   [  32% ] 001/020 VUs  0m38.8s/2m0s  6.00 iters/s
+
+running (0m39.9s), 024/043 VUs, 282 complete and 0 interrupted iterations
+cadastro_fechado   [  33% ] 3/3 VUs      0m39.8s/2m00.0s
+compra_fechado     [  33% ] 20/20 VUs    0m39.8s/2m00.0s
+navegacao_aberto   [  33% ] 001/020 VUs  0m39.8s/2m0s  6.00 iters/s
+time="2026-12-12T18:21:57-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":29,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+
+running (0m40.9s), 024/043 VUs, 290 complete and 0 interrupted iterations
+cadastro_fechado   [  34% ] 3/3 VUs      0m40.8s/2m00.0s
+compra_fechado     [  34% ] 20/20 VUs    0m40.8s/2m00.0s
+navegacao_aberto   [  34% ] 001/020 VUs  0m40.8s/2m0s  6.00 iters/s
+time="2026-12-12T18:21:57-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":35,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+time="2026-12-12T18:21:58-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":24,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+
+running (0m41.9s), 024/043 VUs, 298 complete and 0 interrupted iterations
+cadastro_fechado   [  35% ] 3/3 VUs      0m41.8s/2m00.0s
+compra_fechado     [  35% ] 20/20 VUs    0m41.8s/2m00.0s
+navegacao_aberto   [  35% ] 001/020 VUs  0m41.8s/2m0s  6.00 iters/s
+time="2026-12-12T18:21:58-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":31,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+
+running (0m42.9s), 024/043 VUs, 308 complete and 0 interrupted iterations
+cadastro_fechado   [  36% ] 3/3 VUs      0m42.8s/2m00.0s
+compra_fechado     [  36% ] 20/20 VUs    0m42.8s/2m00.0s
+navegacao_aberto   [  36% ] 001/020 VUs  0m42.8s/2m0s  6.00 iters/s
+time="2026-12-12T18:22:00-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":39,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+
+running (0m43.9s), 024/043 VUs, 316 complete and 0 interrupted iterations
+cadastro_fechado   [  36% ] 3/3 VUs      0m43.8s/2m00.0s
+compra_fechado     [  36% ] 20/20 VUs    0m43.8s/2m00.0s
+navegacao_aberto   [  36% ] 001/020 VUs  0m43.8s/2m0s  6.00 iters/s
+time="2026-12-12T18:22:01-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":37,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+
+running (0m44.9s), 024/043 VUs, 322 complete and 0 interrupted iterations
+cadastro_fechado   [  37% ] 3/3 VUs      0m44.8s/2m00.0s
+compra_fechado     [  37% ] 20/20 VUs    0m44.8s/2m00.0s
+navegacao_aberto   [  37% ] 001/020 VUs  0m44.8s/2m0s  6.00 iters/s
+time="2026-12-12T18:22:01-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":27,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+
+running (0m45.9s), 025/043 VUs, 330 complete and 0 interrupted iterations
+cadastro_fechado   [  38% ] 3/3 VUs      0m45.8s/2m00.0s
+compra_fechado     [  38% ] 20/20 VUs    0m45.8s/2m00.0s
+navegacao_aberto   [  38% ] 002/020 VUs  0m45.8s/2m0s  6.00 iters/s
+time="2026-12-12T18:22:02-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":40,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+time="2026-12-12T18:22:02-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"GET /orders\",\"method\":\"GET\",\"url\":\"http://localhost:3000/orders?status=PENDING\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":39,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+time="2026-12-12T18:22:03-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":41,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+
+running (0m46.9s), 025/043 VUs, 338 complete and 0 interrupted iterations
+cadastro_fechado   [  39% ] 3/3 VUs      0m46.8s/2m00.0s
+compra_fechado     [  39% ] 20/20 VUs    0m46.8s/2m00.0s
+navegacao_aberto   [  39% ] 002/020 VUs  0m46.8s/2m0s  6.00 iters/s
+time="2026-12-12T18:22:03-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":38,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+
+running (0m47.9s), 027/043 VUs, 343 complete and 0 interrupted iterations
+cadastro_fechado   [  40% ] 3/3 VUs      0m47.8s/2m00.0s
+compra_fechado     [  40% ] 20/20 VUs    0m47.8s/2m00.0s
+navegacao_aberto   [  40% ] 004/020 VUs  0m47.8s/2m0s  6.00 iters/s
+
+running (0m48.9s), 025/043 VUs, 355 complete and 0 interrupted iterations
+cadastro_fechado   [  41% ] 3/3 VUs      0m48.8s/2m00.0s
+compra_fechado     [  41% ] 20/20 VUs    0m48.8s/2m00.0s
+navegacao_aberto   [  41% ] 002/020 VUs  0m48.8s/2m0s  6.00 iters/s
+time="2026-12-12T18:22:05-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":30,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+
+running (0m49.9s), 024/043 VUs, 366 complete and 0 interrupted iterations
+cadastro_fechado   [  41% ] 3/3 VUs      0m49.8s/2m00.0s
+compra_fechado     [  41% ] 20/20 VUs    0m49.8s/2m00.0s
+navegacao_aberto   [  41% ] 001/020 VUs  0m49.8s/2m0s  6.00 iters/s
+time="2026-12-12T18:22:06-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":25,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+time="2026-12-12T18:22:07-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":33,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+
+running (0m50.9s), 024/043 VUs, 375 complete and 0 interrupted iterations
+cadastro_fechado   [  42% ] 3/3 VUs      0m50.8s/2m00.0s
+compra_fechado     [  42% ] 20/20 VUs    0m50.8s/2m00.0s
+navegacao_aberto   [  42% ] 001/020 VUs  0m50.8s/2m0s  6.00 iters/s
+time="2026-12-12T18:22:07-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":32,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+time="2026-12-12T18:22:08-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":34,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+
+running (0m51.9s), 024/043 VUs, 381 complete and 0 interrupted iterations
+cadastro_fechado   [  43% ] 3/3 VUs      0m51.8s/2m00.0s
+compra_fechado     [  43% ] 20/20 VUs    0m51.8s/2m00.0s
+navegacao_aberto   [  43% ] 001/020 VUs  0m51.8s/2m0s  6.00 iters/s
+
+running (0m52.9s), 024/043 VUs, 389 complete and 0 interrupted iterations
+cadastro_fechado   [  44% ] 3/3 VUs      0m52.8s/2m00.0s
+compra_fechado     [  44% ] 20/20 VUs    0m52.8s/2m00.0s
+navegacao_aberto   [  44% ] 001/020 VUs  0m52.8s/2m0s  6.00 iters/s
+time="2026-12-12T18:22:09-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":35,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+time="2026-12-12T18:22:09-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"GET /orders\",\"method\":\"GET\",\"url\":\"http://localhost:3000/orders?status=PENDING\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":34,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+
+running (0m53.9s), 024/043 VUs, 395 complete and 0 interrupted iterations
+cadastro_fechado   [  45% ] 3/3 VUs      0m53.8s/2m00.0s
+compra_fechado     [  45% ] 20/20 VUs    0m53.8s/2m00.0s
+navegacao_aberto   [  45% ] 001/020 VUs  0m53.8s/2m0s  6.00 iters/s
+time="2026-12-12T18:22:11-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":39,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+
+running (0m54.9s), 024/043 VUs, 405 complete and 0 interrupted iterations
+cadastro_fechado   [  46% ] 3/3 VUs      0m54.8s/2m00.0s
+compra_fechado     [  46% ] 20/20 VUs    0m54.8s/2m00.0s
+navegacao_aberto   [  46% ] 001/020 VUs  0m54.8s/2m0s  6.00 iters/s
+time="2026-12-12T18:22:11-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"GET /orders\",\"method\":\"GET\",\"url\":\"http://localhost:3000/orders?status=PENDING\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":35,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+time="2026-12-12T18:22:12-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":31,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+
+running (0m55.9s), 024/043 VUs, 416 complete and 0 interrupted iterations
+cadastro_fechado   [  46% ] 3/3 VUs      0m55.8s/2m00.0s
+compra_fechado     [  46% ] 20/20 VUs    0m55.8s/2m00.0s
+navegacao_aberto   [  46% ] 001/020 VUs  0m55.8s/2m0s  6.00 iters/s
+time="2026-12-12T18:22:12-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":40,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+time="2026-12-12T18:22:13-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":37,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+
+running (0m56.9s), 024/043 VUs, 425 complete and 0 interrupted iterations
+cadastro_fechado   [  47% ] 3/3 VUs      0m56.8s/2m00.0s
+compra_fechado     [  47% ] 20/20 VUs    0m56.8s/2m00.0s
+navegacao_aberto   [  47% ] 001/020 VUs  0m56.8s/2m0s  6.00 iters/s
+
+running (0m57.9s), 024/043 VUs, 431 complete and 0 interrupted iterations
+cadastro_fechado   [  48% ] 3/3 VUs      0m57.8s/2m00.0s
+compra_fechado     [  48% ] 20/20 VUs    0m57.8s/2m00.0s
+navegacao_aberto   [  48% ] 001/020 VUs  0m57.8s/2m0s  6.00 iters/s
+time="2026-12-12T18:22:14-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":38,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+
+running (0m58.9s), 024/043 VUs, 440 complete and 0 interrupted iterations
+cadastro_fechado   [  49% ] 3/3 VUs      0m58.8s/2m00.0s
+compra_fechado     [  49% ] 20/20 VUs    0m58.8s/2m00.0s
+navegacao_aberto   [  49% ] 001/020 VUs  0m58.8s/2m0s  6.00 iters/s
+time="2026-12-12T18:22:15-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":41,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+
+running (0m59.9s), 024/043 VUs, 448 complete and 0 interrupted iterations
+cadastro_fechado   [  50% ] 3/3 VUs      0m59.8s/2m00.0s
+compra_fechado     [  50% ] 20/20 VUs    0m59.8s/2m00.0s
+navegacao_aberto   [  50% ] 001/020 VUs  0m59.8s/2m0s  6.00 iters/s
+
+running (1m00.9s), 024/043 VUs, 459 complete and 0 interrupted iterations
+cadastro_fechado   [  51% ] 3/3 VUs      1m00.8s/2m00.0s
+compra_fechado     [  51% ] 20/20 VUs    1m00.8s/2m00.0s
+navegacao_aberto   [  51% ] 001/020 VUs  1m00.8s/2m0s  6.00 iters/s
+
+running (1m01.9s), 024/043 VUs, 466 complete and 0 interrupted iterations
+cadastro_fechado   [  51% ] 3/3 VUs      1m01.8s/2m00.0s
+compra_fechado     [  51% ] 20/20 VUs    1m01.8s/2m00.0s
+navegacao_aberto   [  51% ] 001/020 VUs  1m01.8s/2m0s  6.00 iters/s
+time="2026-12-12T18:22:18-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":43,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+time="2026-12-12T18:22:18-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":34,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+
+running (1m02.9s), 024/043 VUs, 474 complete and 0 interrupted iterations
+cadastro_fechado   [  52% ] 3/3 VUs      1m02.8s/2m00.0s
+compra_fechado     [  52% ] 20/20 VUs    1m02.8s/2m00.0s
+navegacao_aberto   [  52% ] 001/020 VUs  1m02.8s/2m0s  6.00 iters/s
+time="2026-12-12T18:22:20-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":33,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+
+running (1m03.9s), 024/043 VUs, 482 complete and 0 interrupted iterations
+cadastro_fechado   [  53% ] 3/3 VUs      1m03.8s/2m00.0s
+compra_fechado     [  53% ] 20/20 VUs    1m03.8s/2m00.0s
+navegacao_aberto   [  53% ] 001/020 VUs  1m03.8s/2m0s  6.00 iters/s
+time="2026-12-12T18:22:20-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"GET /orders\",\"method\":\"GET\",\"url\":\"http://localhost:3000/orders?status=PENDING\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":43,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+
+running (1m04.9s), 024/043 VUs, 488 complete and 0 interrupted iterations
+cadastro_fechado   [  54% ] 3/3 VUs      1m04.8s/2m00.0s
+compra_fechado     [  54% ] 20/20 VUs    1m04.8s/2m00.0s
+navegacao_aberto   [  54% ] 001/020 VUs  1m04.8s/2m0s  6.00 iters/s
+
+running (1m05.9s), 024/043 VUs, 498 complete and 0 interrupted iterations
+cadastro_fechado   [  55% ] 3/3 VUs      1m05.8s/2m00.0s
+compra_fechado     [  55% ] 20/20 VUs    1m05.8s/2m00.0s
+navegacao_aberto   [  55% ] 001/020 VUs  1m05.8s/2m0s  6.00 iters/s
+
+running (1m06.9s), 024/043 VUs, 510 complete and 0 interrupted iterations
+cadastro_fechado   [  56% ] 3/3 VUs      1m06.8s/2m00.0s
+compra_fechado     [  56% ] 20/20 VUs    1m06.8s/2m00.0s
+navegacao_aberto   [  56% ] 001/020 VUs  1m06.8s/2m0s  6.00 iters/s
+
+running (1m07.9s), 024/043 VUs, 518 complete and 0 interrupted iterations
+cadastro_fechado   [  56% ] 3/3 VUs      1m07.8s/2m00.0s
+compra_fechado     [  56% ] 20/20 VUs    1m07.8s/2m00.0s
+navegacao_aberto   [  56% ] 001/020 VUs  1m07.8s/2m0s  6.00 iters/s
+
+running (1m08.9s), 024/043 VUs, 525 complete and 0 interrupted iterations
+cadastro_fechado   [  57% ] 3/3 VUs      1m08.8s/2m00.0s
+compra_fechado     [  57% ] 20/20 VUs    1m08.8s/2m00.0s
+navegacao_aberto   [  57% ] 001/020 VUs  1m08.8s/2m0s  6.00 iters/s
+time="2026-12-12T18:22:25-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"GET /orders\",\"method\":\"GET\",\"url\":\"http://localhost:3000/orders?status=PENDING\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":31,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+
+running (1m09.9s), 024/043 VUs, 534 complete and 0 interrupted iterations
+cadastro_fechado   [  58% ] 3/3 VUs      1m09.8s/2m00.0s
+compra_fechado     [  58% ] 20/20 VUs    1m09.8s/2m00.0s
+navegacao_aberto   [  58% ] 001/020 VUs  1m09.8s/2m0s  6.00 iters/s
+time="2026-12-12T18:22:26-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"GET /orders\",\"method\":\"GET\",\"url\":\"http://localhost:3000/orders?status=PENDING\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":40,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+
+running (1m10.9s), 024/043 VUs, 543 complete and 0 interrupted iterations
+cadastro_fechado   [  59% ] 3/3 VUs      1m10.8s/2m00.0s
+compra_fechado     [  59% ] 20/20 VUs    1m10.8s/2m00.0s
+navegacao_aberto   [  59% ] 001/020 VUs  1m10.8s/2m0s  6.00 iters/s
+time="2026-12-12T18:22:28-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"GET /orders\",\"method\":\"GET\",\"url\":\"http://localhost:3000/orders?status=PENDING\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":27,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+
+running (1m11.9s), 024/043 VUs, 552 complete and 0 interrupted iterations
+cadastro_fechado   [  60% ] 3/3 VUs      1m11.8s/2m00.0s
+compra_fechado     [  60% ] 20/20 VUs    1m11.8s/2m00.0s
+navegacao_aberto   [  60% ] 001/020 VUs  1m11.8s/2m0s  6.00 iters/s
+time="2026-12-12T18:22:28-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"GET /orders\",\"method\":\"GET\",\"url\":\"http://localhost:3000/orders?status=PENDING\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":38,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+
+running (1m12.9s), 024/043 VUs, 560 complete and 0 interrupted iterations
+cadastro_fechado   [  61% ] 3/3 VUs      1m12.8s/2m00.0s
+compra_fechado     [  61% ] 20/20 VUs    1m12.8s/2m00.0s
+navegacao_aberto   [  61% ] 001/020 VUs  1m12.8s/2m0s  6.00 iters/s
+time="2026-12-12T18:22:30-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"POST /orders\",\"method\":\"POST\",\"url\":\"http://localhost:3000/orders\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":43,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+
+running (1m13.9s), 024/043 VUs, 567 complete and 0 interrupted iterations
+cadastro_fechado   [  61% ] 3/3 VUs      1m13.8s/2m00.0s
+compra_fechado     [  61% ] 20/20 VUs    1m13.8s/2m00.0s
+navegacao_aberto   [  61% ] 001/020 VUs  1m13.8s/2m0s  6.00 iters/s
+
+running (1m14.9s), 027/043 VUs, 574 complete and 0 interrupted iterations
+cadastro_fechado   [  62% ] 3/3 VUs      1m14.8s/2m00.0s
+compra_fechado     [  62% ] 20/20 VUs    1m14.8s/2m00.0s
+navegacao_aberto   [  62% ] 004/020 VUs  1m14.8s/2m0s  6.00 iters/s
+time="2026-12-12T18:22:31-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"GET /orders\",\"method\":\"GET\",\"url\":\"http://localhost:3000/orders?status=PENDING\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":23,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+
+running (1m15.9s), 025/043 VUs, 583 complete and 0 interrupted iterations
+cadastro_fechado   [  63% ] 3/3 VUs      1m15.8s/2m00.0s
+compra_fechado     [  63% ] 20/20 VUs    1m15.8s/2m00.0s
+navegacao_aberto   [  63% ] 002/020 VUs  1m15.8s/2m0s  6.00 iters/s
+
+running (1m16.9s), 024/043 VUs, 591 complete and 0 interrupted iterations
+cadastro_fechado   [  64% ] 3/3 VUs      1m16.8s/2m00.0s
+compra_fechado     [  64% ] 20/20 VUs    1m16.8s/2m00.0s
+navegacao_aberto   [  64% ] 001/020 VUs  1m16.8s/2m0s  6.00 iters/s
+
+running (1m17.9s), 024/043 VUs, 597 complete and 0 interrupted iterations
+cadastro_fechado   [  65% ] 3/3 VUs      1m17.8s/2m00.0s
+compra_fechado     [  65% ] 20/20 VUs    1m17.8s/2m00.0s
+navegacao_aberto   [  65% ] 001/020 VUs  1m17.8s/2m0s  6.00 iters/s
+
+running (1m18.9s), 025/043 VUs, 606 complete and 0 interrupted iterations
+cadastro_fechado   [  66% ] 3/3 VUs      1m18.8s/2m00.0s
+compra_fechado     [  66% ] 20/20 VUs    1m18.8s/2m00.0s
+navegacao_aberto   [  66% ] 002/020 VUs  1m18.8s/2m0s  6.00 iters/s
+time="2026-12-12T18:22:35-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"GET /orders\",\"method\":\"GET\",\"url\":\"http://localhost:3000/orders?status=PENDING\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":35,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+
+running (1m19.9s), 025/043 VUs, 615 complete and 0 interrupted iterations
+cadastro_fechado   [  66% ] 3/3 VUs      1m19.8s/2m00.0s
+compra_fechado     [  66% ] 20/20 VUs    1m19.8s/2m00.0s
+navegacao_aberto   [  66% ] 002/020 VUs  1m19.8s/2m0s  6.00 iters/s
+
+running (1m20.9s), 024/043 VUs, 626 complete and 0 interrupted iterations
+cadastro_fechado   [  67% ] 3/3 VUs      1m20.8s/2m00.0s
+compra_fechado     [  67% ] 20/20 VUs    1m20.8s/2m00.0s
+navegacao_aberto   [  67% ] 001/020 VUs  1m20.8s/2m0s  6.00 iters/s
+
+running (1m21.9s), 024/043 VUs, 636 complete and 0 interrupted iterations
+cadastro_fechado   [  68% ] 3/3 VUs      1m21.8s/2m00.0s
+compra_fechado     [  68% ] 20/20 VUs    1m21.8s/2m00.0s
+navegacao_aberto   [  68% ] 001/020 VUs  1m21.8s/2m0s  6.00 iters/s
+
+running (1m22.9s), 024/043 VUs, 644 complete and 0 interrupted iterations
+cadastro_fechado   [  69% ] 3/3 VUs      1m22.8s/2m00.0s
+compra_fechado     [  69% ] 20/20 VUs    1m22.8s/2m00.0s
+navegacao_aberto   [  69% ] 001/020 VUs  1m22.8s/2m0s  6.00 iters/s
+time="2026-12-12T18:22:40-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"GET /orders\",\"method\":\"GET\",\"url\":\"http://localhost:3000/orders?status=PENDING\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":27,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+
+running (1m23.9s), 024/043 VUs, 652 complete and 0 interrupted iterations
+cadastro_fechado   [  70% ] 3/3 VUs      1m23.8s/2m00.0s
+compra_fechado     [  70% ] 20/20 VUs    1m23.8s/2m00.0s
+navegacao_aberto   [  70% ] 001/020 VUs  1m23.8s/2m0s  6.00 iters/s
+
+running (1m24.9s), 024/043 VUs, 660 complete and 0 interrupted iterations
+cadastro_fechado   [  71% ] 3/3 VUs      1m24.8s/2m00.0s
+compra_fechado     [  71% ] 20/20 VUs    1m24.8s/2m00.0s
+navegacao_aberto   [  71% ] 001/020 VUs  1m24.8s/2m0s  6.00 iters/s
+
+running (1m25.9s), 024/043 VUs, 670 complete and 0 interrupted iterations
+cadastro_fechado   [  71% ] 3/3 VUs      1m25.8s/2m00.0s
+compra_fechado     [  71% ] 20/20 VUs    1m25.8s/2m00.0s
+navegacao_aberto   [  71% ] 001/020 VUs  1m25.8s/2m0s  6.00 iters/s
+
+running (1m26.9s), 024/043 VUs, 679 complete and 0 interrupted iterations
+cadastro_fechado   [  72% ] 3/3 VUs      1m26.8s/2m00.0s
+compra_fechado     [  72% ] 20/20 VUs    1m26.8s/2m00.0s
+navegacao_aberto   [  72% ] 001/020 VUs  1m26.8s/2m0s  6.00 iters/s
+
+running (1m27.9s), 025/043 VUs, 685 complete and 0 interrupted iterations
+cadastro_fechado   [  73% ] 3/3 VUs      1m27.8s/2m00.0s
+compra_fechado     [  73% ] 20/20 VUs    1m27.8s/2m00.0s
+navegacao_aberto   [  73% ] 002/020 VUs  1m27.8s/2m0s  6.00 iters/s
+time="2026-12-12T18:22:44-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"GET /orders\",\"method\":\"GET\",\"url\":\"http://localhost:3000/orders?status=PENDING\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":32,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+time="2026-12-12T18:22:45-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"GET /orders\",\"method\":\"GET\",\"url\":\"http://localhost:3000/orders?status=PENDING\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":37,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+
+running (1m28.9s), 025/043 VUs, 691 complete and 0 interrupted iterations
+cadastro_fechado   [  74% ] 3/3 VUs      1m28.8s/2m00.0s
+compra_fechado     [  74% ] 20/20 VUs    1m28.8s/2m00.0s
+navegacao_aberto   [  74% ] 002/020 VUs  1m28.8s/2m0s  6.00 iters/s
+time="2026-12-12T18:22:46-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"GET /orders\",\"method\":\"GET\",\"url\":\"http://localhost:3000/orders?status=PENDING\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":23,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+
+running (1m29.9s), 024/043 VUs, 700 complete and 0 interrupted iterations
+cadastro_fechado   [  75% ] 3/3 VUs      1m29.8s/2m00.0s
+compra_fechado     [  75% ] 20/20 VUs    1m29.8s/2m00.0s
+navegacao_aberto   [  75% ] 001/020 VUs  1m29.8s/2m0s  6.00 iters/s
+
+running (1m30.9s), 024/043 VUs, 710 complete and 0 interrupted iterations
+cadastro_fechado   [  76% ] 3/3 VUs      1m30.8s/2m00.0s
+compra_fechado     [  76% ] 20/20 VUs    1m30.8s/2m00.0s
+navegacao_aberto   [  76% ] 001/020 VUs  1m30.8s/2m0s  6.00 iters/s
+
+running (1m31.9s), 024/043 VUs, 716 complete and 0 interrupted iterations
+cadastro_fechado   [  76% ] 3/3 VUs      1m31.8s/2m00.0s
+compra_fechado     [  76% ] 20/20 VUs    1m31.8s/2m00.0s
+navegacao_aberto   [  76% ] 001/020 VUs  1m31.8s/2m0s  6.00 iters/s
+time="2026-12-12T18:22:48-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"GET /orders\",\"method\":\"GET\",\"url\":\"http://localhost:3000/orders?status=PENDING\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":30,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+time="2026-12-12T18:22:48-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"GET /orders\",\"method\":\"GET\",\"url\":\"http://localhost:3000/orders?status=PENDING\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":21,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+time="2026-12-12T18:22:49-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"GET /orders\",\"method\":\"GET\",\"url\":\"http://localhost:3000/orders?status=PENDING\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":33,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+
+running (1m32.9s), 024/043 VUs, 724 complete and 0 interrupted iterations
+cadastro_fechado   [  77% ] 3/3 VUs      1m32.8s/2m00.0s
+compra_fechado     [  77% ] 20/20 VUs    1m32.8s/2m00.0s
+navegacao_aberto   [  77% ] 001/020 VUs  1m32.8s/2m0s  6.00 iters/s
+
+running (1m33.9s), 024/043 VUs, 737 complete and 0 interrupted iterations
+cadastro_fechado   [  78% ] 3/3 VUs      1m33.8s/2m00.0s
+compra_fechado     [  78% ] 20/20 VUs    1m33.8s/2m00.0s
+navegacao_aberto   [  78% ] 001/020 VUs  1m33.8s/2m0s  6.00 iters/s
+
+running (1m34.9s), 024/043 VUs, 746 complete and 0 interrupted iterations
+cadastro_fechado   [  79% ] 3/3 VUs      1m34.8s/2m00.0s
+compra_fechado     [  79% ] 20/20 VUs    1m34.8s/2m00.0s
+navegacao_aberto   [  79% ] 001/020 VUs  1m34.8s/2m0s  6.00 iters/s
+time="2026-12-12T18:22:51-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"GET /orders\",\"method\":\"GET\",\"url\":\"http://localhost:3000/orders?status=PENDING\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":38,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+
+running (1m35.9s), 024/043 VUs, 754 complete and 0 interrupted iterations
+cadastro_fechado   [  80% ] 3/3 VUs      1m35.8s/2m00.0s
+compra_fechado     [  80% ] 20/20 VUs    1m35.8s/2m00.0s
+navegacao_aberto   [  80% ] 001/020 VUs  1m35.8s/2m0s  6.00 iters/s
+
+running (1m36.9s), 023/043 VUs, 764 complete and 0 interrupted iterations
+cadastro_fechado   [  81% ] 3/3 VUs      1m36.8s/2m00.0s
+compra_fechado     [  81% ] 19/20 VUs    1m36.8s/2m00.0s
+navegacao_aberto   [  81% ] 001/020 VUs  1m36.8s/2m0s  6.00 iters/s
+
+running (1m37.9s), 023/043 VUs, 771 complete and 0 interrupted iterations
+cadastro_fechado   [  81% ] 3/3 VUs      1m37.8s/2m00.0s
+compra_fechado     [  81% ] 19/20 VUs    1m37.8s/2m00.0s
+navegacao_aberto   [  81% ] 001/020 VUs  1m37.8s/2m0s  6.00 iters/s
+
+running (1m38.9s), 023/043 VUs, 779 complete and 0 interrupted iterations
+cadastro_fechado   [  82% ] 3/3 VUs      1m38.8s/2m00.0s
+compra_fechado     [  82% ] 19/20 VUs    1m38.8s/2m00.0s
+navegacao_aberto   [  82% ] 001/020 VUs  1m38.8s/2m0s  6.00 iters/s
+
+running (1m39.9s), 025/043 VUs, 783 complete and 0 interrupted iterations
+cadastro_fechado   [  83% ] 3/3 VUs      1m39.8s/2m00.0s
+compra_fechado     [  83% ] 19/20 VUs    1m39.8s/2m00.0s
+navegacao_aberto   [  83% ] 003/020 VUs  1m39.8s/2m0s  6.00 iters/s
+
+running (1m40.9s), 022/043 VUs, 793 complete and 0 interrupted iterations
+cadastro_fechado   [  84% ] 3/3 VUs      1m40.8s/2m00.0s
+compra_fechado     [  84% ] 17/20 VUs    1m40.8s/2m00.0s
+navegacao_aberto   [  84% ] 002/020 VUs  1m40.8s/2m0s  6.00 iters/s
+time="2026-12-12T18:22:57-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"GET /orders\",\"method\":\"GET\",\"url\":\"http://localhost:3000/orders?status=PENDING\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":29,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+
+running (1m41.9s), 021/043 VUs, 801 complete and 0 interrupted iterations
+cadastro_fechado   [  85% ] 3/3 VUs      1m41.8s/2m00.0s
+compra_fechado     [  85% ] 17/20 VUs    1m41.8s/2m00.0s
+navegacao_aberto   [  85% ] 001/020 VUs  1m41.8s/2m0s  6.00 iters/s
+
+running (1m42.9s), 021/043 VUs, 809 complete and 0 interrupted iterations
+cadastro_fechado   [  86% ] 3/3 VUs      1m42.8s/2m00.0s
+compra_fechado     [  86% ] 17/20 VUs    1m42.8s/2m00.0s
+navegacao_aberto   [  86% ] 001/020 VUs  1m42.8s/2m0s  6.00 iters/s
+
+running (1m43.9s), 020/043 VUs, 817 complete and 0 interrupted iterations
+cadastro_fechado   [  86% ] 2/3 VUs      1m43.8s/2m00.0s
+compra_fechado     [  86% ] 17/20 VUs    1m43.8s/2m00.0s
+navegacao_aberto   [  86% ] 001/020 VUs  1m43.8s/2m0s  6.00 iters/s
+
+running (1m44.9s), 020/043 VUs, 826 complete and 0 interrupted iterations
+cadastro_fechado   [  87% ] 2/3 VUs      1m44.8s/2m00.0s
+compra_fechado     [  87% ] 17/20 VUs    1m44.8s/2m00.0s
+navegacao_aberto   [  87% ] 001/020 VUs  1m44.8s/2m0s  6.00 iters/s
+
+running (1m45.9s), 019/043 VUs, 833 complete and 0 interrupted iterations
+cadastro_fechado   [  88% ] 2/3 VUs      1m45.8s/2m00.0s
+compra_fechado     [  88% ] 16/20 VUs    1m45.8s/2m00.0s
+navegacao_aberto   [  88% ] 001/020 VUs  1m45.8s/2m0s  6.00 iters/s
+time="2026-12-12T18:23:02-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"GET /orders\",\"method\":\"GET\",\"url\":\"http://localhost:3000/orders?status=PENDING\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":31,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+
+running (1m46.9s), 016/043 VUs, 844 complete and 0 interrupted iterations
+cadastro_fechado   [  89% ] 2/3 VUs      1m46.8s/2m00.0s
+compra_fechado     [  89% ] 13/20 VUs    1m46.8s/2m00.0s
+navegacao_aberto   [  89% ] 001/020 VUs  1m46.8s/2m0s  6.00 iters/s
+
+running (1m47.9s), 015/043 VUs, 854 complete and 0 interrupted iterations
+cadastro_fechado   [  90% ] 2/3 VUs      1m47.8s/2m00.0s
+compra_fechado     [  90% ] 12/20 VUs    1m47.8s/2m00.0s
+navegacao_aberto   [  90% ] 001/020 VUs  1m47.8s/2m0s  6.00 iters/s
+
+running (1m48.9s), 015/043 VUs, 862 complete and 0 interrupted iterations
+cadastro_fechado   [  91% ] 2/3 VUs      1m48.8s/2m00.0s
+compra_fechado     [  91% ] 12/20 VUs    1m48.8s/2m00.0s
+navegacao_aberto   [  91% ] 001/020 VUs  1m48.8s/2m0s  6.00 iters/s
+
+running (1m49.9s), 013/043 VUs, 871 complete and 0 interrupted iterations
+cadastro_fechado   [  91% ] 2/3 VUs      1m49.8s/2m00.0s
+compra_fechado     [  91% ] 10/20 VUs    1m49.8s/2m00.0s
+navegacao_aberto   [  91% ] 001/020 VUs  1m49.8s/2m0s  6.00 iters/s
+
+running (1m50.9s), 013/043 VUs, 877 complete and 0 interrupted iterations
+cadastro_fechado   [  92% ] 2/3 VUs      1m50.8s/2m00.0s
+compra_fechado     [  92% ] 10/20 VUs    1m50.8s/2m00.0s
+navegacao_aberto   [  92% ] 001/020 VUs  1m50.8s/2m0s  6.00 iters/s
+
+running (1m51.9s), 012/043 VUs, 884 complete and 0 interrupted iterations
+cadastro_fechado   [  93% ] 1/3 VUs      1m51.8s/2m00.0s
+compra_fechado     [  93% ] 10/20 VUs    1m51.8s/2m00.0s
+navegacao_aberto   [  93% ] 001/020 VUs  1m51.8s/2m0s  6.00 iters/s
+
+running (1m52.9s), 012/043 VUs, 891 complete and 0 interrupted iterations
+cadastro_fechado   [  94% ] 1/3 VUs      1m52.8s/2m00.0s
+compra_fechado     [  94% ] 10/20 VUs    1m52.8s/2m00.0s
+navegacao_aberto   [  94% ] 001/020 VUs  1m52.8s/2m0s  6.00 iters/s
+
+running (1m53.9s), 011/043 VUs, 898 complete and 0 interrupted iterations
+cadastro_fechado   [  95% ] 1/3 VUs      1m53.8s/2m00.0s
+compra_fechado     [  95% ] 09/20 VUs    1m53.8s/2m00.0s
+navegacao_aberto   [  95% ] 001/020 VUs  1m53.8s/2m0s  6.00 iters/s
+
+running (1m54.9s), 011/043 VUs, 904 complete and 0 interrupted iterations
+cadastro_fechado   [  96% ] 1/3 VUs      1m54.8s/2m00.0s
+compra_fechado     [  96% ] 09/20 VUs    1m54.8s/2m00.0s
+navegacao_aberto   [  96% ] 001/020 VUs  1m54.8s/2m0s  6.00 iters/s
+
+running (1m55.9s), 011/043 VUs, 911 complete and 0 interrupted iterations
+cadastro_fechado   [  96% ] 1/3 VUs      1m55.8s/2m00.0s
+compra_fechado     [  96% ] 09/20 VUs    1m55.8s/2m00.0s
+navegacao_aberto   [  96% ] 001/020 VUs  1m55.8s/2m0s  6.00 iters/s
+
+running (1m56.9s), 009/043 VUs, 919 complete and 0 interrupted iterations
+cadastro_fechado   [  97% ] 1/3 VUs      1m56.8s/2m00.0s
+compra_fechado     [  97% ] 07/20 VUs    1m56.8s/2m00.0s
+navegacao_aberto   [  97% ] 001/020 VUs  1m56.8s/2m0s  6.00 iters/s
+
+running (1m57.9s), 009/043 VUs, 927 complete and 0 interrupted iterations
+cadastro_fechado   [  98% ] 1/3 VUs      1m57.8s/2m00.0s
+compra_fechado     [  98% ] 07/20 VUs    1m57.8s/2m00.0s
+navegacao_aberto   [  98% ] 001/020 VUs  1m57.8s/2m0s  6.00 iters/s
+time="2026-12-12T18:23:15-03:00" level=warning msg="{\"kind\":\"app\",\"endpoint\":\"GET /orders\",\"method\":\"GET\",\"url\":\"http://localhost:3000/orders?status=PENDING\",\"status\":503,\"error\":\"\",\"error_code\":1503,\"vu\":21,\"body\":\"{\\\"error\\\":\\\"Falha temporária ao processar a solicitação\\\"}\"}" source=console
+
+running (1m58.9s), 006/043 VUs, 936 complete and 0 interrupted iterations
+cadastro_fechado   [  99% ] 1/3 VUs      1m58.8s/2m00.0s
+compra_fechado     [  99% ] 04/20 VUs    1m58.8s/2m00.0s
+navegacao_aberto   [  99% ] 001/020 VUs  1m58.8s/2m0s  6.00 iters/s
+
+running (1m59.9s), 006/043 VUs, 942 complete and 0 interrupted iterations
+cadastro_fechado   [ 100% ] 1/3 VUs      1m59.8s/2m00.0s
+compra_fechado     [ 100% ] 04/20 VUs    1m59.8s/2m00.0s
+navegacao_aberto   [ 100% ] 001/020 VUs  1m59.8s/2m0s  6.00 iters/s
+
+running (2m00.9s), 004/043 VUs, 947 complete and 0 interrupted iterations
+cadastro_fechado ↓ [ 100% ] 1/3 VUs      2m0s 
+compra_fechado   ↓ [ 100% ] 04/20 VUs    2m0s 
+navegacao_aberto ✓ [ 100% ] 000/020 VUs  2m0s  6.00 iters/s
+
+running (2m01.9s), 003/043 VUs, 948 complete and 0 interrupted iterations
+cadastro_fechado ↓ [ 100% ] 1/3 VUs      2m0s 
+compra_fechado   ↓ [ 100% ] 04/20 VUs    2m0s 
+navegacao_aberto ✓ [ 100% ] 000/020 VUs  2m0s  6.00 iters/s
+
+running (2m02.9s), 003/043 VUs, 948 complete and 0 interrupted iterations
+cadastro_fechado ↓ [ 100% ] 1/3 VUs      2m0s 
+compra_fechado   ↓ [ 100% ] 04/20 VUs    2m0s 
+navegacao_aberto ✓ [ 100% ] 000/020 VUs  2m0s  6.00 iters/s
+
+running (2m03.9s), 002/043 VUs, 949 complete and 0 interrupted iterations
+cadastro_fechado ✓ [ 100% ] 0/3 VUs      2m0s 
+compra_fechado   ↓ [ 100% ] 04/20 VUs    2m0s 
+navegacao_aberto ✓ [ 100% ] 000/020 VUs  2m0s  6.00 iters/s
+
+running (2m04.9s), 002/043 VUs, 949 complete and 0 interrupted iterations
+cadastro_fechado ✓ [ 100% ] 0/3 VUs      2m0s 
+compra_fechado   ↓ [ 100% ] 04/20 VUs    2m0s 
+navegacao_aberto ✓ [ 100% ] 000/020 VUs  2m0s  6.00 iters/s
+
+running (2m05.9s), 002/043 VUs, 949 complete and 0 interrupted iterations
+cadastro_fechado ✓ [ 100% ] 0/3 VUs      2m0s 
+compra_fechado   ↓ [ 100% ] 04/20 VUs    2m0s 
+navegacao_aberto ✓ [ 100% ] 000/020 VUs  2m0s  6.00 iters/s
+
+running (2m06.9s), 002/043 VUs, 949 complete and 0 interrupted iterations
+cadastro_fechado ✓ [ 100% ] 0/3 VUs      2m0s 
+compra_fechado   ↓ [ 100% ] 04/20 VUs    2m0s 
+navegacao_aberto ✓ [ 100% ] 000/020 VUs  2m0s  6.00 iters/s
+time="2026-12-12T18:23:23-03:00" level=info msg="[teardown] token do setup ainda válido: true | início: 2026-12-12T21:21:16.522Z" source=console
+
+=== Resumo por endpoint (SLO: média <= 400 ms | erros da aplicação <= 1%) ===
+endpoint                  reqs   avg ms   p95 ms   max ms   app err  script  transp  SLO avg SLO err
+GET /status               1      2.3      2.3      2.3      0.00%    0.00%   0.00%   OK      OK
+POST /auth/register       89     4.7      5.9      17.2     0.00%    0.00%   0.00%   OK      OK
+POST /auth/login          90     4.5      5.7      7.3      0.00%    0.00%   0.00%   OK      OK
+GET /auth/me              91     0.5      0.8      4.0      0.00%    0.00%   0.00%   OK      OK
+GET /users/me             69     0.3      0.5      0.7      0.00%    0.00%   0.00%   OK      OK
+GET /categories           722    0.5      0.7      5.0      0.00%    0.00%   0.00%   OK      OK
+GET /products             724    203.1    201.6    801.5    0.00%    0.00%   0.00%   OK      OK
+GET /products/:id         882    0.4      0.6      8.3      0.00%    0.00%   0.00%   OK      OK
+GET /products/:id/stock   882    0.3      0.4      4.8      0.00%    0.00%   0.00%   OK      OK
+GET /search/products      882    66.4     51.8     2001.3   0.00%    0.00%   0.00%   OK      OK
+GET /cart                 322    0.4      0.8      4.8      0.00%    0.00%   0.00%   OK      OK
+DELETE /cart              141    0.4      0.5      0.8      0.00%    0.00%   0.00%   OK      OK
+POST /cart/items          161    0.4      0.6      2.7      0.00%    0.00%   0.00%   OK      OK
+POST /orders              161    50.9     51.5     52.1     87.58%   0.00%   0.00%   OK      VIOLA
+GET /orders               161    50.9     51.7     54.3     17.39%   0.00%   0.00%   OK      VIOLA
+GET /orders/:id           20     0.4      0.7      0.7      0.00%    0.00%   0.00%   OK      OK
+
+http_reqs: 5398 (42.45/s) | iterations: 951 | dropped_iterations: 0
+checks: 96.03% | app_errors: 3.13% | script_errors: 0.00% | transport_errors: 0.00%
+users_registered: 89 | cart_items_added: 161 | orders_created: 20 | orders_failed: 141 | stock_guard_skips: 0
+
+Thresholds VIOLADOS (2):
+  ✗ app_errors{endpoint:order_create}: rate<=0.01
+  ✗ app_errors{endpoint:orders_list}: rate<=0.01
+
+running (2m07.2s), 000/043 VUs, 951 complete and 0 interrupted iterations
+cadastro_fechado ✓ [ 100% ] 0/3 VUs      2m0s 
+compra_fechado   ✓ [ 100% ] 00/20 VUs    2m0s 
+navegacao_aberto ✓ [ 100% ] 000/020 VUs  2m0s  6.00 iters/s
+time="2026-12-12T18:23:23-03:00" level=error msg="thresholds on metrics 'app_errors{endpoint:order_create}, app_errors{endpoint:orders_list}' have been crossed"

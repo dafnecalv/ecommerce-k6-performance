@@ -1,0 +1,39 @@
+# Execução simplificada:
+#   docker compose up -d api                       # sobe a API
+#   docker compose run --rm k6 smoke               # smoke test
+#   docker compose run --rm k6 load                # carga (perfil media, modelo fechado + aberto)
+#   LOAD_PROFILE=alta docker compose run --rm k6 load
+#   docker compose down
+services:
+  api:
+    build:
+      context: .
+      dockerfile: docker/api.Dockerfile
+    ports:
+      - "3000:3000"
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost:3000/status"]
+      interval: 3s
+      timeout: 2s
+      retries: 20
+
+  k6:
+    image: grafana/k6:1.4.2
+    user: "0:0" # permite gravar em test/k6/results no volume montado
+    depends_on:
+      api:
+        condition: service_healthy
+    working_dir: /work
+    volumes:
+      - ./test/k6:/work/test/k6
+    ports:
+      - "5665:5665" # web dashboard ao vivo: http://localhost:5665
+    environment:
+      BASE_URL: http://api:3000
+      ADMIN_EMAIL: ${ADMIN_EMAIL:-admin@ecommerce.local}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-123456}
+      LOAD_PROFILE: ${LOAD_PROFILE:-media}
+      MODEL: ${MODEL:-both}
+      K6_WEB_DASHBOARD_HOST: 0.0.0.0
+    entrypoint: ["/bin/sh", "/work/test/k6/scripts/run-docker.sh"]
+    command: ["smoke"]

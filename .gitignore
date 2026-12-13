@@ -1,0 +1,4 @@
+node_modules/
+api/node_modules/
+# resultados de execuções novas (as evidências entregues ficam versionadas)
+test/k6/results/latest/
